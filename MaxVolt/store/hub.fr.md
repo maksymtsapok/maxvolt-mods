@@ -29,4 +29,6 @@ D'abord la ligne de lancement, ensuite l'abonnement. Avec la ligne toujours là 
 
 Si les mods ont épargné quelques nerfs, un café fait toujours plaisir sur [Ko-fi](https://ko-fi.com/maxvolt) ([Donatello](https://donatello.to/maksymtsapok) pour l'Ukraine). Une note et un commentaire sur la page du Workshop aident beaucoup aussi.
 
+Le code source est ouvert sur [GitHub](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

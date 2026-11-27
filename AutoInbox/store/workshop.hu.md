@@ -46,4 +46,6 @@ A régi mentések működnek. A mod csak olyan döntéseket hoz, amelyeket kézz
 
 Ha a mod megkímélte az idegeidet, egy kávénak mindig örülök a [Ko-fi](https://ko-fi.com/maxvolt) ([Donatello](https://donatello.to/maksymtsapok) ukrán támogatóknak) oldalon. Egy értékelés és egy hozzászólás a Workshop oldalon is sokat segít.
 
+A forráskód nyílt, megtalálod a [GitHubon](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

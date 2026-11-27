@@ -40,4 +40,6 @@ A régi mentések működnek. Más BepInEx modok nem romlanak el.
 
 Ha a mod megmentett egy meccset vagy egy estét, jólesik egy kávé a [Ko-fi](https://ko-fi.com/maxvolt) oldalon ([Donatello](https://donatello.to/maksymtsapok) Ukrajnából). Egy értékelés és egy hozzászólás a Workshopban is sokat segít.
 
+A forráskód nyílt, megtalálod a [GitHubon](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

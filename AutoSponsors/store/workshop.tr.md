@@ -45,4 +45,6 @@ Eski kayıtlar çalışır. Mod hiçbir oyun kuralını değiştirmez: sadece sp
 
 Mod biraz sinir tasarrufu sağladıysa [Ko-fi](https://ko-fi.com/maxvolt) üzerinden bir kahve her zaman makbule geçer (Ukrayna için [Donatello](https://donatello.to/maksymtsapok)). Atölye sayfasına bırakılan puan ve yorum da çok yardımcı oluyor.
 
+Kaynak kodu [GitHub](https://github.com/maksymtsapok/maxvolt-mods) üzerinde açık.
+
 MaxVolt

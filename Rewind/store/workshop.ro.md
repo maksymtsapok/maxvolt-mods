@@ -40,4 +40,6 @@ Salvările vechi funcționează. Alte moduri BepInEx merg mai departe.
 
 Dacă modul a salvat un meci sau o seară, o cafea pe [Ko-fi](https://ko-fi.com/maxvolt) prinde bine ([Donatello](https://donatello.to/maksymtsapok) din Ucraina). O notă și un comentariu în Workshop ajută mult.
 
+Codul sursă este deschis pe [GitHub](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

@@ -29,4 +29,6 @@ Eerst moet de opstartregel weg, pas daarna het abonnement. Met de regel er nog i
 
 Als de mods wat zenuwen hebben gespaard, is een koffie altijd welkom op [Ko-fi](https://ko-fi.com/maxvolt) ([Donatello](https://donatello.to/maksymtsapok) voor Oekraïne). Een beoordeling en een reactie op de Workshop-pagina helpen ook veel.
 
+De broncode staat open op [GitHub](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

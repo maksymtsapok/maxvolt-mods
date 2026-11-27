@@ -43,4 +43,6 @@ Gamla sparningar fungerar. Andra BepInEx-moddar fortsätter fungera.
 
 Om moden var kul uppskattas en kaffe: [Ko-fi](https://ko-fi.com/maxvolt) ([Donatello](https://donatello.to/maksymtsapok) från Ukraina). Ett betyg och en kommentar i Workshop hjälper också mycket.
 
+Källkoden är öppen på [GitHub](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

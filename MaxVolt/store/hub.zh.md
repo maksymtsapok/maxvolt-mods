@@ -29,4 +29,6 @@ MaxVolt Mods 是我所有 EM26 模组的基础。它本身不改变游戏：负�
 
 如果这些模组省下了不少心力，欢迎在 [Ko-fi](https://ko-fi.com/maxvolt) 请杯咖啡（乌克兰玩家可用 [Donatello](https://donatello.to/maksymtsapok)）。在创意工坊页面留个评分和评论也很有帮助。
 
+源代码已在 [GitHub](https://github.com/maksymtsapok/maxvolt-mods) 开源。
+
 MaxVolt

@@ -45,4 +45,6 @@ Las partidas antiguas funcionan. El mod no cambia ninguna regla del juego: solo 
 
 Si el mod ahorró algunos nervios, un café siempre se agradece en [Ko-fi](https://ko-fi.com/maxvolt) ([Donatello](https://donatello.to/maksymtsapok) para Ucrania). Una valoración y un comentario en la página del Workshop también ayudan mucho.
 
+El código fuente está abierto en [GitHub](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

@@ -46,4 +46,6 @@ PRの提案（撮影、配信、SNS）、1週間のチームイベント、選�
 
 MODで少しでも楽になったら、[Ko-fi](https://ko-fi.com/maxvolt) ([Donatello](https://donatello.to/maksymtsapok)、ウクライナの方）でコーヒーをごちそうしてもらえると嬉しいです。ワークショップページでの評価やコメントも大きな助けになります。
 
+ソースコードは [GitHub](https://github.com/maksymtsapok/maxvolt-mods) で公開しています。
+
 MaxVolt

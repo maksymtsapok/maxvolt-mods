@@ -45,4 +45,6 @@ EM26의 스폰서는 게임 용어집에 설명돼 있지만, 이걸 다 머리�
 
 이 모드 덕분에 신경 쓸 일이 줄었다면, [Ko-fi](https://ko-fi.com/maxvolt)에서 커피 한 잔 후원은 언제나 환영입니다 (우크라이나는 [Donatello](https://donatello.to/maksymtsapok)). 창작마당 페이지의 평가와 댓글도 큰 힘이 됩니다.
 
+소스 코드는 [GitHub](https://github.com/maksymtsapok/maxvolt-mods)에 공개되어 있습니다.
+
 MaxVolt

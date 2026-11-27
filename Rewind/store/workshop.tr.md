@@ -40,4 +40,6 @@ Eski kayıtlar çalışır. Diğer BepInEx modları bozulmaz.
 
 Mod bir maçı ya da bir akşamı kurtardıysa [Ko-fi](https://ko-fi.com/maxvolt) üzerinden bir kahve ısmarlamak çok makbule geçer (Ukrayna'dan [Donatello](https://donatello.to/maksymtsapok)). Atölyede puan ve yorum bırakmak da çok yardımcı olur.
 
+Kaynak kodu [GitHub](https://github.com/maksymtsapok/maxvolt-mods) üzerinde açık.
+
 MaxVolt

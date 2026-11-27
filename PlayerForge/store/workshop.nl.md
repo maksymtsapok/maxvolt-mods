@@ -43,4 +43,6 @@ Oude opslagen werken. Andere BepInEx-mods blijven werken.
 
 Als de mod leuk was, helpt een koffie: [Ko-fi](https://ko-fi.com/maxvolt) ([Donatello](https://donatello.to/maksymtsapok) vanuit Oekraïne). Een beoordeling en een reactie in de Workshop helpen ook veel.
 
+De broncode staat open op [GitHub](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

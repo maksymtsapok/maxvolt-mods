@@ -46,4 +46,6 @@ Eski kayıtlar çalışır. Mod yalnızca senin elle de yapabileceğin seçimler
 
 Mod biraz sinirini kurtardıysa [Ko-fi](https://ko-fi.com/maxvolt) ([Donatello](https://donatello.to/maksymtsapok) Ukrayna için) üzerinden bir kahveye her zaman hayır demem. Workshop sayfasında puan ve yorum da çok yardımcı olur.
 
+Kaynak kodu [GitHub](https://github.com/maksymtsapok/maxvolt-mods) üzerinde açık.
+
 MaxVolt

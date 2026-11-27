@@ -46,4 +46,6 @@ PR 제안(화보, 방송, SNS), 1주일 팀 행사, 선수 휴가 요청. 돈이
 
 모드 덕분에 덜 피곤했다면 [Ko-fi](https://ko-fi.com/maxvolt) ([Donatello](https://donatello.to/maksymtsapok), 우크라이나) 에서 커피 한 잔 사 주시면 감사하겠습니다. 창작마당 페이지의 평가와 댓글도 큰 힘이 됩니다.
 
+소스 코드는 [GitHub](https://github.com/maksymtsapok/maxvolt-mods)에 공개되어 있습니다.
+
 MaxVolt

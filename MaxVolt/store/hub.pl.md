@@ -29,4 +29,6 @@ Najpierw trzeba usunąć linijkę z opcji uruchamiania, dopiero potem anulować 
 
 Jeśli mody oszczędziły trochę nerwów, kawa zawsze mile widziana na [Ko-fi](https://ko-fi.com/maxvolt) ([Donatello](https://donatello.to/maksymtsapok) dla Ukrainy). Ocena i komentarz na stronie Warsztatu też bardzo pomagają.
 
+Kod źródłowy jest otwarty na [GitHubie](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

@@ -43,4 +43,6 @@
 
 如果喜欢这个模组，欢迎在 [Ko-fi](https://ko-fi.com/maxvolt) 请杯咖啡（乌克兰玩家可用 [Donatello](https://donatello.to/maksymtsapok)）。在创意工坊留个评分和评论也很有帮助。
 
+源代码已在 [GitHub](https://github.com/maksymtsapok/maxvolt-mods) 开源。
+
 MaxVolt

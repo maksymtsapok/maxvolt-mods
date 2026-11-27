@@ -46,4 +46,6 @@ Salvările vechi funcționează. Modul face doar alegeri pe care le-ai putea fac
 
 Dacă modul ți-a cruțat nervii, o cafea e mereu binevenită pe [Ko-fi](https://ko-fi.com/maxvolt) ([Donatello](https://donatello.to/maksymtsapok) pentru Ucraina). O notă și un comentariu pe pagina Workshop ajută și ele mult.
 
+Codul sursă este deschis pe [GitHub](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

@@ -29,4 +29,6 @@ MaxVolt Mods — это основа для всех моих модов к EM26
 
 Если моды сэкономили нервы, можно закинуть на кофе: [Ko-fi](https://ko-fi.com/maxvolt) ([Donatello](https://donatello.to/maksymtsapok) для Украины). Оценка и комментарий в Мастерской тоже очень помогают.
 
+Исходный код открыт на [GitHub](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

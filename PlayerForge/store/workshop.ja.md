@@ -43,4 +43,6 @@
 
 気に入ってもらえたら、[Ko-fi](https://ko-fi.com/maxvolt) でコーヒーを一杯いただけるとうれしいです（ウクライナからは [Donatello](https://donatello.to/maksymtsapok)）。ワークショップでの評価やコメントも大きな励みになります。
 
+ソースコードは [GitHub](https://github.com/maksymtsapok/maxvolt-mods) で公開しています。
+
 MaxVolt

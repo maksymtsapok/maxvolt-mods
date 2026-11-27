@@ -46,4 +46,6 @@ PR-пропозиції (фотосесії, стріми, соцмережі), 
 
 Якщо мод зберіг нерви, кава завжди доречна на [Donatello](https://donatello.to/maksymtsapok) (або [Ko-fi](https://ko-fi.com/maxvolt) з-за кордону). Оцінка й коментар на сторінці Workshop теж дуже допомагають.
 
+Вихідний код відкритий на [GitHub](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

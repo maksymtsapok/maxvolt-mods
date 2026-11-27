@@ -43,4 +43,6 @@
 
 모드가 마음에 들었다면 커피 한 잔이 힘이 됩니다: [Ko-fi](https://ko-fi.com/maxvolt) (우크라이나에서는 [Donatello](https://donatello.to/maksymtsapok)). 창작마당 평가와 댓글도 큰 도움이 됩니다.
 
+소스 코드는 [GitHub](https://github.com/maksymtsapok/maxvolt-mods)에 공개되어 있습니다.
+
 MaxVolt

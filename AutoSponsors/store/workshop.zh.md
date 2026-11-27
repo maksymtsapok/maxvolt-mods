@@ -45,4 +45,6 @@ EM26 的赞助商规则在游戏术语表里有说明，但要一直记着这些
 
 如果这个模组省下了不少心力，欢迎在 [Ko-fi](https://ko-fi.com/maxvolt) 请杯咖啡（乌克兰玩家可用 [Donatello](https://donatello.to/maksymtsapok)）。在创意工坊页面留个评分和评论也很有帮助。
 
+源代码已在 [GitHub](https://github.com/maksymtsapok/maxvolt-mods) 开源。
+
 MaxVolt

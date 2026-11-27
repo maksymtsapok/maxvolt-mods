@@ -46,4 +46,6 @@ PR 邀约（拍摄、直播、社交媒体）、为期一周的团队活动，�
 
 如果这个模组帮你省了心，欢迎在 [Ko-fi](https://ko-fi.com/maxvolt) ([Donatello](https://donatello.to/maksymtsapok)，乌克兰用户）请我喝杯咖啡。在创意工坊页面评分和留言也很有帮助。
 
+源代码已在 [GitHub](https://github.com/maksymtsapok/maxvolt-mods) 开源。
+
 MaxVolt

@@ -46,4 +46,6 @@ PR-предложения (фотосессии, стримы, соцсети), 
 
 Если мод сберёг нервы, кофе всегда кстати на [Ko-fi](https://ko-fi.com/maxvolt). Оценка и комментарий на странице Workshop тоже очень помогают.
 
+Исходный код открыт на [GitHub](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

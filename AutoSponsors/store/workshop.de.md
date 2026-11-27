@@ -45,4 +45,6 @@ Alte Spielstände funktionieren. Der Mod ändert keine Spielregeln: Er macht nur
 
 Wenn der Mod ein paar Nerven gespart hat, freut sich der Autor über einen Kaffee auf [Ko-fi](https://ko-fi.com/maxvolt) ([Donatello](https://donatello.to/maksymtsapok) für die Ukraine). Eine Bewertung und ein Kommentar auf der Workshop-Seite helfen auch sehr.
 
+Der Quellcode ist offen auf [GitHub](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

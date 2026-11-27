@@ -45,4 +45,6 @@ A régi mentések működnek. A mod nem változtat a játékszabályokon: csak a
 
 Ha a mod megspórolt néhány idegszálat, egy kávét mindig szívesen fogad a szerző a [Ko-fi](https://ko-fi.com/maxvolt) oldalon (Ukrajnából: [Donatello](https://donatello.to/maksymtsapok)). Egy értékelés és egy hozzászólás a Műhely oldalán szintén sokat segít.
 
+A forráskód nyílt, megtalálod a [GitHubon](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

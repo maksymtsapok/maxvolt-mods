@@ -40,4 +40,6 @@ Rewind는 게임 자체의 백업을 사용하며 저장 형식을 바꾸지 않
 
 이 모드가 경기나 저녁 시간을 구해 줬다면 [Ko-fi](https://ko-fi.com/maxvolt)에서 커피 한 잔 사 주시면 큰 힘이 됩니다(우크라이나에서는 [Donatello](https://donatello.to/maksymtsapok)). 창작마당의 평가와 댓글도 많은 도움이 됩니다.
 
+소스 코드는 [GitHub](https://github.com/maksymtsapok/maxvolt-mods)에 공개되어 있습니다.
+
 MaxVolt

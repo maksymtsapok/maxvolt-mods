@@ -43,4 +43,6 @@
 
 Якщо мод сподобався, можна закинути на каву: [Donatello](https://donatello.to/maksymtsapok) з України або [Ko-fi](https://ko-fi.com/maxvolt). Оцінка й коментар у Майстерні теж дуже допомагають.
 
+Вихідний код відкритий на [GitHub](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

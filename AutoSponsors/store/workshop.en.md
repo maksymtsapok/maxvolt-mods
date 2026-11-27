@@ -45,4 +45,6 @@ Old saves work fine. The mod doesn't change any game rules: it only does what ca
 
 If the mod saved some nerves, a coffee is always welcome on [Ko-fi](https://ko-fi.com/maxvolt) ([Donatello](https://donatello.to/maksymtsapok) for Ukraine). A rating and a comment on the Workshop page help a lot too.
 
+The source code is open on [GitHub](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

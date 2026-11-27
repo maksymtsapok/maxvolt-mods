@@ -29,4 +29,6 @@ Först bort med startraden, sedan prenumerationen. Med raden kvar och ingen pren
 
 Om moddarna sparade lite nerver är en kaffe alltid välkommen på [Ko-fi](https://ko-fi.com/maxvolt) ([Donatello](https://donatello.to/maksymtsapok) för Ukraina). Ett betyg och en kommentar på Workshop-sidan hjälper också mycket.
 
+Källkoden är öppen på [GitHub](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

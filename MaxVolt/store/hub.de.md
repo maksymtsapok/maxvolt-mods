@@ -29,4 +29,6 @@ Zuerst muss die Startzeile weg, danach das Abo. Ist die Zeile noch da und das Ab
 
 Wenn die Mods ein paar Nerven gespart haben, freut sich der Autor über einen Kaffee auf [Ko-fi](https://ko-fi.com/maxvolt) ([Donatello](https://donatello.to/maksymtsapok) für die Ukraine). Eine Bewertung und ein Kommentar auf der Workshop-Seite helfen auch sehr.
 
+Der Quellcode ist offen auf [GitHub](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

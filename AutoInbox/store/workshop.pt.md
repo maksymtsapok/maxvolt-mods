@@ -46,4 +46,6 @@ Saves antigos funcionam. O mod só faz escolhas que você poderia fazer à mão.
 
 Se o mod te poupou estresse, um café é sempre bem-vindo no [Ko-fi](https://ko-fi.com/maxvolt) ([Donatello](https://donatello.to/maksymtsapok) para a Ucrânia). Uma avaliação e um comentário na página do Workshop também ajudam muito.
 
+O código-fonte está aberto no [GitHub](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

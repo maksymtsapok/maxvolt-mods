@@ -46,4 +46,6 @@ Old saves work fine. The mod only makes the choices you could make by hand. Unsu
 
 If the mod saved some nerves, a coffee is always welcome on [Ko-fi](https://ko-fi.com/maxvolt) ([Donatello](https://donatello.to/maksymtsapok) for Ukraine). A rating and a comment on the Workshop page help a lot too.
 
+The source code is open on [GitHub](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

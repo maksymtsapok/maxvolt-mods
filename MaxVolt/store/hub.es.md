@@ -29,4 +29,6 @@ Primero fuera la línea de lanzamiento y después la suscripción. Con la línea
 
 Si los mods ahorraron algunos nervios, un café siempre se agradece en [Ko-fi](https://ko-fi.com/maxvolt) ([Donatello](https://donatello.to/maksymtsapok) para Ucrania). Una valoración y un comentario en la página del Workshop también ayudan mucho.
 
+El código fuente está abierto en [GitHub](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

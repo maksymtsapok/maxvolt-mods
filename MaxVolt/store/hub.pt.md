@@ -29,4 +29,6 @@ Primeiro sai a linha de inicialização, depois a inscrição. Com a linha ainda
 
 Se os mods pouparam alguns nervos, um café é sempre bem-vindo no [Ko-fi](https://ko-fi.com/maxvolt) ([Donatello](https://donatello.to/maksymtsapok) para a Ucrânia). Uma avaliação e um comentário na página da Oficina também ajudam muito.
 
+O código-fonte está aberto no [GitHub](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

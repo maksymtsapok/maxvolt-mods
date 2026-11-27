@@ -29,4 +29,6 @@ Prima va tolta la riga di avvio, poi l'iscrizione. Con la riga ancora lì e senz
 
 Se le mod hanno risparmiato qualche nervo, un caffè è sempre gradito su [Ko-fi](https://ko-fi.com/maxvolt) ([Donatello](https://donatello.to/maksymtsapok) per l'Ucraina). Anche un voto e un commento sulla pagina del Workshop aiutano molto.
 
+Il codice sorgente è aperto su [GitHub](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

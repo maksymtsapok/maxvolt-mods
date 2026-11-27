@@ -45,4 +45,6 @@ Gamla sparfiler fungerar. Moddet ändrar inga spelregler: det gör bara det som 
 
 Om moddet sparade lite nerver är en kaffe alltid välkommen på [Ko-fi](https://ko-fi.com/maxvolt) ([Donatello](https://donatello.to/maksymtsapok) för Ukraina). Ett betyg och en kommentar på Workshop-sidan hjälper också mycket.
 
+Källkoden är öppen på [GitHub](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

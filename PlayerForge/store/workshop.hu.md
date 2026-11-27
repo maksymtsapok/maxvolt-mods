@@ -43,4 +43,6 @@ A régi mentések működnek. Más BepInEx modok nem romlanak el.
 
 Ha tetszett a mod, egy kávé jólesik: [Ko-fi](https://ko-fi.com/maxvolt) (Ukrajnából [Donatello](https://donatello.to/maksymtsapok)). Egy értékelés és egy hozzászólás a Workshopban is sokat segít.
 
+A forráskód nyílt, megtalálod a [GitHubon](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

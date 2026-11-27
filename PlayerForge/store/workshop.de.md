@@ -43,4 +43,6 @@ Alte Spielstände funktionieren. Andere BepInEx-Mods laufen weiter.
 
 Wenn der Mod Spaß gemacht hat, freut sich der Autor über einen Kaffee auf [Ko-fi](https://ko-fi.com/maxvolt) ([Donatello](https://donatello.to/maksymtsapok) für die Ukraine). Eine Bewertung und ein Kommentar im Workshop helfen auch sehr.
 
+Der Quellcode ist offen auf [GitHub](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

@@ -43,4 +43,6 @@ Stare zapisy działają. Inne mody na BepInEx się nie psują.
 
 Jeśli mod się spodobał, można postawić kawę: [Ko-fi](https://ko-fi.com/maxvolt) ([Donatello](https://donatello.to/maksymtsapok) z Ukrainy). Ocena i komentarz w Warsztacie też bardzo pomagają.
 
+Kod źródłowy jest otwarty na [GitHubie](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

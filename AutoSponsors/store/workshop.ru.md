@@ -45,4 +45,6 @@
 
 Если мод сэкономил нервы, можно закинуть на кофе: [Ko-fi](https://ko-fi.com/maxvolt) ([Donatello](https://donatello.to/maksymtsapok) для Украины). Оценка и комментарий в Мастерской тоже очень помогают.
 
+Исходный код открыт на [GitHub](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

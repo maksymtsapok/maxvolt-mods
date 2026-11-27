@@ -29,4 +29,6 @@ The launch line has to go first, the subscription second. With the line still th
 
 If the mods saved some nerves, a coffee is always welcome on [Ko-fi](https://ko-fi.com/maxvolt) ([Donatello](https://donatello.to/maksymtsapok) for Ukraine). A rating and a comment on the Workshop page help a lot too.
 
+The source code is open on [GitHub](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt

@@ -45,4 +45,6 @@ Oude saves werken. De mod verandert geen enkele spelregel: hij doet alleen wat o
 
 Als de mod wat zenuwen heeft gespaard, is een koffie altijd welkom op [Ko-fi](https://ko-fi.com/maxvolt) ([Donatello](https://donatello.to/maksymtsapok) voor Oekraïne). Een beoordeling en een reactie op de Workshop-pagina helpen ook veel.
 
+De broncode staat open op [GitHub](https://github.com/maksymtsapok/maxvolt-mods).
+
 MaxVolt
