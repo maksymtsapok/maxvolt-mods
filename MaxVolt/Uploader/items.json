@@ -37,7 +37,7 @@
         "MaxVolt\\store\\screens\\hub_menu.jpg",
         "MaxVolt\\store\\screens\\hub_panel.jpg"
       ],
-      "changeNote": "1.3.1: small bug fixes."
+      "changeNote": "1.3.2: another Workshop item can no longer replace a MaxVolt mod."
     },
     {
       "key": "autosponsors",
