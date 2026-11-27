@@ -1,0 +1,7 @@
+Player Forge removes photo backgrounds on your own PC. Nothing is uploaded anywhere.
+
+u2netp.onnx - U-2-Net (small) by Xuebin Qin et al., https://github.com/xuebinqin/U-2-Net
+  Licence: Apache License 2.0. ONNX export as distributed by the rembg project (MIT).
+
+onnxruntime.dll, Microsoft.ML.OnnxRuntime.dll - ONNX Runtime 1.20.1 by Microsoft
+  Licence: MIT, https://github.com/microsoft/onnxruntime (telemetry is switched off by Player Forge).

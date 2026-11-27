@@ -1,0 +1,73 @@
+# Whitelist: this folder also holds research dumps, decompiled game code, builds and unrelated projects.
+# Only the files listed below are published. Nothing generated from the game (interop dlls, ISIL/RVA dumps,
+# decompiled sources) may ever be added.
+*
+!*/
+
+!/.gitignore
+!/README.md
+!/LICENSE
+
+# hub, uploader, launcher, build tools, store texts
+!/MaxVolt/Hub/*.cs
+!/MaxVolt/Hub/*.csproj
+!/MaxVolt/Hub/catalog.json
+!/MaxVolt/Hub/covers/*.png
+!/MaxVolt/Uploader/Program.cs
+!/MaxVolt/Uploader/*.csproj
+!/MaxVolt/Uploader/items.json
+!/MaxVolt/Uploader/steam_appid.txt
+!/MaxVolt/Launcher/MaxVolt.cmd
+!/MaxVolt/tools/*.py
+!/MaxVolt/tools/*.ps1
+!/MaxVolt/store/hub.*.md
+!/MaxVolt/store/hub_preview.png
+!/MaxVolt/store/screens/*.jpg
+!/MaxVolt/store/workshop_ids.json
+!/MaxVolt/assets/*
+!/MaxVolt/licenses/*
+
+# Auto Sponsors
+!/AutoSponsors/*.cs
+!/AutoSponsors/*.csproj
+!/AutoSponsors/maxvolt.json
+!/AutoSponsors/i18n/*.csv
+!/AutoSponsors/store/workshop.*.md
+!/AutoSponsors/store/preview.png
+!/AutoSponsors/store/screens/*.jpg
+!/AutoSponsors/store/screens/panel.png
+
+# Auto Inbox
+!/AutoInbox/*.cs
+!/AutoInbox/*.csproj
+!/AutoInbox/maxvolt.json
+!/AutoInbox/store/workshop.*.md
+!/AutoInbox/store/preview.png
+!/AutoInbox/store/screens/*.jpg
+
+# Rewind
+!/Rewind/src/*.cs
+!/Rewind/src/*.csproj
+!/Rewind/maxvolt.json
+!/Rewind/store/workshop.*.md
+!/Rewind/store/preview.png
+!/Rewind/store/screens/*.jpg
+
+# Player Forge
+!/PlayerForge/src/*.cs
+!/PlayerForge/src/*.csproj
+!/PlayerForge/maxvolt.json
+!/PlayerForge/cutout/THIRD-PARTY.txt
+!/PlayerForge/tests/Program.cs
+!/PlayerForge/tests/*.csproj
+!/PlayerForge/store/workshop.*.md
+!/PlayerForge/store/preview.png
+!/PlayerForge/store/screens/*.jpg
+!/PlayerForge/store/guide/make_guide.py
+!/PlayerForge/store/guide/img/*
+
+# never, even if matched above
+**/bin/
+**/obj/
+*.dll
+*.log

@@ -1,0 +1,32 @@
+MaxVolt Mods, EM26 için yaptığım tüm modların temeli. Tek başına oyunu değiştirmez: mod yükleyicisini kurar ve abone olunan tüm MaxVolt modlarını çeker. Arşiv ve klasörlerle uğraşmaya gerek kalmasın diye yaptım: bir kez ayarlanır, sonra her mod sadece bir abonelikten ibaret.
+
+## Kurulum
+
+1. Bu öğeye abonelik.
+2. Bu satır Steam'e bir kez eklenir: Esports Manager 2026 → Özellikler → Başlatma Seçenekleri.
+[code]"..\..\workshop\content\2749950\{HUB_ID}\MaxVolt.cmd" %command%[/code]
+3. Bu kadar. İlk açılış biraz uzun sürer, sonrası her zamanki gibi.
+
+## İçinde ne var
+
+- Ana menüde MAXVOLT MODS girişi: modların listesi, her birinin kendi düğmesi ve ayarları.
+- MaxVolt modları aboneliklerden kendiliğinden çekilir, güncellemeler de. Abonelikten sonra mod bir sonraki açılışta çalışır.
+- Başka modlardan gelen bir BepInEx zaten kuruluysa olduğu gibi kalır, hiçbir şey bozulmaz.
+- Oyunun dilini konuşur, 20 dilin hepsini.
+
+## MaxVolt modları
+
+- Auto Sponsors: takımın gerçekten alabileceği en iyi sponsorlarla anlaşır, görev ödüllerini alır ve daha iyi ekipmanları takar.
+- Rewind: kariyeri istenen an kaydetme (F5), saniyeler içinde yükleme (F9), her maçtan önce kopya. Oyun maç ortasında çökerse Devam, hükmen yenilgi yerine maçtan öncesine döndürür.
+- Player Forge: kariyerde istediğin oyuncuyu oluşturma (F7), var olanları düzenleme ve oyuncuları kısa bir kodla paylaşma.
+- Auto Inbox: spam ve scout önerisi yok; bilet, otel, davalar, sadece onay isteyen mektuplar ve boştaki para modda.
+
+## Nasıl kaldırılır
+
+Önce başlatma satırı silinir, sonra abonelik iptal edilir. Satır duruyor ama abonelik yoksa Steam oyunu başlatamaz. Yükleyicinin kendisini kaldırmak için oyun klasöründe winhttp.dll, doorstop_config.ini, .doorstop_version ile BepInEx ve dotnet klasörleri silinir.
+
+## Destek
+
+Modlar biraz sinir tasarrufu sağladıysa [Ko-fi](https://ko-fi.com/maxvolt) üzerinden bir kahve her zaman makbule geçer (Ukrayna için [Donatello](https://donatello.to/maksymtsapok)). Atölye sayfasına bırakılan puan ve yorum da çok yardımcı oluyor.
+
+MaxVolt

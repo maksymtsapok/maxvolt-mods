@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>MaxVolt logo</title>
+  <!-- Background -->
+  <rect x="0" y="0" width="512" height="512" rx="112" fill="#141A2E"/>
+
+  <!-- M -->
+  <path fill="#D9A33A" d="M56 360 V152 H102 L136 262 L170 152 H216 V360 H174 V246 L152 316 H120 L98 246 V360 Z"/>
+
+  <!-- V -->
+  <path fill="#D9A33A" d="M302 152 H348 L380 296 L412 152 H458 L404 360 H356 Z"/>
+
+  <!-- Lightning bolt -->
+  <path fill="#BFE0FF" stroke="#141A2E" stroke-width="8" stroke-linejoin="round"
+        d="M268 118 H306 L280 222 H310 L240 396 L258 262 H230 Z"/>
+</svg>

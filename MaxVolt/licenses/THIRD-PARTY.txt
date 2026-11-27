@@ -1,0 +1,19 @@
+MaxVolt Mods ships these third-party components unchanged unless noted:
+
+BepInEx 6 (Unity IL2CPP, bleeding edge build 793)
+  License: LGPL-2.1          https://github.com/BepInEx/BepInEx
+Unity Doorstop (winhttp.dll)
+  License: LGPL-2.1          https://github.com/NeighTools/UnityDoorstop
+Il2CppInterop (Runtime, Common, HarmonySupport, Generator)
+  License: LGPL-3.0          https://github.com/BepInEx/Il2CppInterop
+  MODIFIED to run on Unity 6000.5 / IL2CPP metadata v107.
+  The full source change is in il2cppinterop_unity6000_5.diff next to this file.
+HarmonyX
+  License: MIT               https://github.com/BepInEx/HarmonyX
+.NET 6 runtime (dotnet folder)
+  License: MIT               https://github.com/dotnet/runtime
+
+BepInEx\interop contains assemblies generated from the game by Il2CppInterop so that mods can call
+into Esports Manager 2026. They contain no game code, only signatures.
+
+MaxVolt Mods and Auto Sponsors: (c) Maksym Tsapok (MaxVolt).

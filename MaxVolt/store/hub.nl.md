@@ -1,0 +1,32 @@
+MaxVolt Mods is de basis voor al mijn mods voor EM26. Op zichzelf verandert het niets aan het spel: het installeert de modloader en haalt alle MaxVolt-mods binnen waarop een abonnement is. Ik heb het gemaakt zodat niemand met archieven en mappen hoeft te klooien: één keer instellen, daarna is elke mod gewoon een abonnement.
+
+## Installatie
+
+1. Een abonnement op dit item.
+2. Deze regel gaat één keer in Steam: Esports Manager 2026 → Eigenschappen → Opstartopties.
+[code]"..\..\workshop\content\2749950\{HUB_ID}\MaxVolt.cmd" %command%[/code]
+3. Dat was het. De eerste keer opstarten duurt iets langer, daarna gaat alles zoals altijd.
+
+## Wat erin zit
+
+- Een onderdeel MAXVOLT MODS in het hoofdmenu: de lijst met mods, elk met een eigen schakelaar en instellingen.
+- MaxVolt-mods worden vanzelf uit de abonnementen gehaald, updates ook. Na het abonneren werkt een mod vanaf de volgende start.
+- Staat BepInEx van andere mods al geïnstalleerd, dan blijft dat zoals het is en gaat er niets kapot.
+- Het spreekt de taal van het spel, alle 20.
+
+## MaxVolt-mods
+
+- Auto Sponsors: tekent de beste sponsors die het team echt kan krijgen, haalt questbeloningen op en zet betere apparatuur in.
+- Rewind: de carrière op elk moment opslaan (F5), in seconden laden (F9), een kopie voor elke wedstrijd. Crasht het spel midden in een wedstrijd, dan gaat Doorgaan terug naar voor de wedstrijd in plaats van een nederlaag.
+- Player Forge: elke speler maken in de carrière (F7), bestaande spelers bewerken en spelers delen met een korte code.
+- Auto Inbox: geen spam of scoutvoorstellen; tickets, hotels, rechtszaken, "alleen OK"-mails en vrij geld worden voor je geregeld.
+
+## Verwijderen
+
+Eerst moet de opstartregel weg, pas daarna het abonnement. Met de regel er nog in en zonder abonnement kan Steam het spel niet starten. Om de loader zelf te verwijderen, worden winhttp.dll, doorstop_config.ini, .doorstop_version en de mappen BepInEx en dotnet in de spelmap gewist.
+
+## Steunen
+
+Als de mods wat zenuwen hebben gespaard, is een koffie altijd welkom op [Ko-fi](https://ko-fi.com/maxvolt) ([Donatello](https://donatello.to/maksymtsapok) voor Oekraïne). Een beoordeling en een reactie op de Workshop-pagina helpen ook veel.
+
+MaxVolt

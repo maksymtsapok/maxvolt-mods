@@ -1,0 +1,12 @@
+keys,en,uk
+hud.status,"Sponsors {0}/{1}: {2} paying, {3} pending","Спонсори {0}/{1}: платять {2}, чекаємо {3}"
+hud.status2,Top tier you can sign: {0} (rating {1}),Вам доступний рівень до {0} (рейтинг {1})
+hud.em,Chance of a yes: {3}% ({1} {2}),Шанс на згоду: {3}% ({1} {2})
+hud.noem,No {0}: only {1}% say yes,{0} немає: згода лише в {1}%
+hud.offer,"Offer to {0} ({1}): ${3}k in quests, {4}%","Пропозиція для {0} ({1}): завдання на ${3}k, {4}%"
+hud.signed,"{0} signed ({1}, {2})","{0}: підписано ({1}, {2})"
+hud.refused,{0} said no. Next one up,{0} відмовили. Пишемо наступному
+hud.claimed,{0}: +{1},{0}: +{1}
+hud.device,bootcamp device,девайс у буткемп
+hud.rotate,{0} is used up. Signing a fresh one,{0}: завдання скінчились. Беремо свіжого
+hud.nocareer,Load a career first,Завантажте кар'єру

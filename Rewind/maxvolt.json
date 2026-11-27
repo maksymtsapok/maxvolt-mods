@@ -1,0 +1,32 @@
+{
+  "id": "rewind",
+  "dll": "MaxVolt.Rewind.dll",
+  "version": "1.0.2",
+  "name": {
+    "en": "Rewind", "uk": "Rewind", "ru": "Rewind", "fr": "Rewind", "de": "Rewind", "es": "Rewind", "pl": "Rewind",
+    "pt": "Rewind", "zh": "Rewind", "sv": "Rewind", "tr": "Rewind", "hr": "Rewind", "nl": "Rewind", "hu": "Rewind",
+    "it": "Rewind", "ja": "Rewind", "kk": "Rewind", "ko": "Rewind", "ro": "Rewind", "sk": "Rewind"
+  },
+  "description": {
+    "en": "Save your career at any moment (F5) and load it back in seconds (F9). Saves itself before every live match, so a crash no longer costs you the match.",
+    "uk": "Зберігай кар'єру будь-коли (F5) і повертайся за кілька секунд (F9). Сам зберігається перед кожним живим матчем, тож виліт гри більше не коштує тобі матчу.",
+    "ru": "Сохраняй карьеру в любой момент (F5) и возвращайся за пару секунд (F9). Сам сохраняется перед каждым живым матчем, так что вылет игры больше не стоит тебе матча.",
+    "fr": "Sauvegarde ta carrière à tout moment (F5) et reviens-y en quelques secondes (F9). Sauvegarde aussi avant chaque match en direct : un plantage ne te coûte plus le match.",
+    "de": "Speichere deine Karriere jederzeit (F5) und lade sie in Sekunden zurück (F9). Sichert auch vor jedem Live-Match, ein Absturz kostet dich das Match nicht mehr.",
+    "es": "Guarda tu carrera cuando quieras (F5) y vuelve en segundos (F9). También guarda antes de cada partido en directo: un cierre ya no te cuesta el partido.",
+    "pl": "Zapisuj karierę w dowolnej chwili (F5) i wracaj w kilka sekund (F9). Zapisuje też przed każdym meczem na żywo, więc crash nie kosztuje cię meczu.",
+    "pt": "Salve sua carreira a qualquer momento (F5) e volte em segundos (F9). Também salva antes de cada partida ao vivo: um crash não te custa mais a partida.",
+    "zh": "随时保存生涯（F5），几秒内读档回去（F9）。每场直播比赛前自动存档，游戏崩溃不再白白判负。",
+    "sv": "Spara karriären när du vill (F5) och ladda tillbaka på sekunder (F9). Sparar även före varje direktsänd match, så en krasch kostar inte längre matchen.",
+    "tr": "Kariyerini istediğin an kaydet (F5), saniyeler içinde geri yükle (F9). Her canlı maçtan önce de kaydeder; çökme artık maça mal olmaz.",
+    "hr": "Spremi karijeru bilo kada (F5) i vrati se za nekoliko sekundi (F9). Sprema i prije svakog meča uživo, pa te pad igre više ne košta meča.",
+    "nl": "Sla je carrière op wanneer je wilt (F5) en laad terug in seconden (F9). Slaat ook op voor elke live wedstrijd, dus een crash kost je de wedstrijd niet meer.",
+    "hu": "Mentsd a karriert bármikor (F5), és pár másodperc alatt töltsd vissza (F9). Minden élő meccs előtt is ment, így egy összeomlás már nem kerül meccsbe.",
+    "it": "Salva la carriera quando vuoi (F5) e torna indietro in pochi secondi (F9). Salva anche prima di ogni partita dal vivo: un crash non ti costa più la partita.",
+    "ja": "いつでもキャリアをセーブ（F5）、数秒でロード（F9）。ライブ試合の前にも自動セーブするので、クラッシュで試合を失いません。",
+    "kk": "Мансапты кез келген сәтте сақтаңыз (F5) және бірнеше секундта қайтарыңыз (F9). Әр тікелей матч алдында да сақтайды, ойын құласа матчтан айырылмайсыз.",
+    "ko": "언제든 커리어를 저장하고(F5) 몇 초 만에 불러오세요(F9). 라이브 경기 전마다 자동 저장하니 게임이 꺼져도 경기를 잃지 않습니다.",
+    "ro": "Salvează cariera oricând (F5) și revino în câteva secunde (F9). Salvează și înainte de fiecare meci live, așa că un crash nu te mai costă meciul.",
+    "sk": "Ukladaj kariéru kedykoľvek (F5) a vráť sa za pár sekúnd (F9). Ukladá aj pred každým živým zápasom, takže pád hry ťa už nestojí zápas."
+  }
+}

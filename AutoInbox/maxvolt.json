@@ -1,0 +1,30 @@
+{
+  "id": "autoinbox",
+  "dll": "MaxVolt.AutoInbox.dll",
+  "version": "1.0.2",
+  "name": {
+    "en": "Auto Inbox"
+  },
+  "description": {
+    "en": "Takes the routine off your hands: no spam letters or scout pitches, standard tickets and hotels, lawsuits, OK-only letters and free money handled for you.",
+    "uk": "Знімає з тебе рутину: без спаму в пошті й пропозицій скаута, звичайні квитки й готелі, позови, листи «просто ОК» і вільні гроші мод вирішує сам.",
+    "ru": "Снимает с тебя рутину: без спама в почте и предложений скаута, обычные билеты и отели, иски, письма «просто ОК» и свободные деньги мод решает сам.",
+    "fr": "Te débarrasse de la routine : plus de spam ni de propositions du recruteur ; billets et hôtels standard, procès, lettres « juste OK » et argent libre gérés pour toi.",
+    "de": "Nimmt dir die Routine ab: kein Spam und keine Scout-Vorschläge; Standardtickets und -hotels, Klagen, „Nur OK“-Mails und freies Geld erledigt der Mod.",
+    "es": "Te quita la rutina: sin spam ni propuestas del ojeador; billetes y hoteles estándar, demandas, cartas de «solo OK» y dinero libre resueltos por ti.",
+    "pl": "Zdejmuje z ciebie rutynę: bez spamu i propozycji skauta; zwykłe bilety i hotele, pozwy, listy „tylko OK” i wolne pieniądze załatwia mod.",
+    "pt": "Tira a rotina das suas mãos: sem spam nem sugestões do olheiro; passagens e hotéis padrão, processos, cartas de \"só OK\" e dinheiro livre resolvidos por você.",
+    "zh": "替你处理日常琐事：不再有垃圾邮件和球探推荐；普通机票和酒店、诉讼、只需确认的邮件和闲置资金都由模组处理。",
+    "sv": "Tar hand om rutinen: inget spam eller scoutförslag; standardbiljetter och hotell, stämningar, \"bara OK\"-brev och fria pengar sköts åt dig.",
+    "tr": "Rutini senden alır: spam ve scout önerisi yok; standart bilet ve otel, davalar, sadece onay isteyen mektuplar ve boştaki para modda.",
+    "hr": "Preuzima rutinu: bez spama i prijedloga skauta; obične karte i hoteli, tužbe, pisma „samo OK” i slobodni novac rješava mod.",
+    "nl": "Neemt de sleur van je over: geen spam of scoutvoorstellen; standaardtickets en -hotels, rechtszaken, \"alleen OK\"-mails en vrij geld geregeld.",
+    "hu": "Leveszi rólad a rutint: nincs spam és felderítői ajánlat; normál jegyek és szállodák, perek, „csak OK” levelek és szabad pénz a mod dolga.",
+    "it": "Ti toglie la routine: niente spam né proposte dell'osservatore; biglietti e hotel standard, cause, lettere \"solo OK\" e soldi liberi gestiti per te.",
+    "ja": "雑務を引き受けるMOD：スパムメールとスカウトの推薦をなくし、通常の航空券とホテル、訴訟、OKだけのメール、余った資金を処理します。",
+    "kk": "Күнделікті ұсақ істерді өзіне алады: спам мен скаут ұсыныстары жоқ; қарапайым билет пен қонақүй, сот талаптары, «тек ОК» хаттары мен бос ақша.",
+    "ko": "귀찮은 일을 대신 처리: 스팸 메일과 스카우트 추천 없음, 일반 항공권·호텔, 소송, 확인만 하는 메일, 남는 돈까지 모드가 처리합니다.",
+    "ro": "Preia rutina: fără spam și propuneri ale scouterului; bilete și hoteluri standard, procese, scrisori „doar OK” și bani liberi rezolvate pentru tine.",
+    "sk": "Zoberie ti rutinu: bez spamu a návrhov skauta; bežné lístky a hotely, žaloby, listy „len OK“ a voľné peniaze vybaví mod."
+  }
+}

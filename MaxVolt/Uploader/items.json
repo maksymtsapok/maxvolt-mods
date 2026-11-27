@@ -1,0 +1,206 @@
+{
+  "root": "C:\\Users\\User\\Desktop\\Розробка\\MaxVolt\\Моди",
+  "idsFile": "MaxVolt\\store\\workshop_ids.json",
+  "changeNote": "1.0.0: first release",
+  "items": [
+    {
+      "key": "hub",
+      "title": "MaxVolt Mods — Mod Hub & Settings",
+      "titles": {
+        "en": "MaxVolt Mods — Mod Hub & Settings",
+        "uk": "MaxVolt Mods — Хаб і налаштування модів",
+        "ru": "MaxVolt Mods — Хаб и настройки модов",
+        "fr": "MaxVolt Mods — Hub et réglages des mods",
+        "de": "MaxVolt Mods — Mod-Hub und Einstellungen",
+        "es": "MaxVolt Mods — Hub y ajustes de mods",
+        "pl": "MaxVolt Mods — Hub i ustawienia modów",
+        "pt": "MaxVolt Mods — Hub e configurações de mods",
+        "zh": "MaxVolt Mods — 模组中心与设置",
+        "sv": "MaxVolt Mods — Modhubb och inställningar",
+        "tr": "MaxVolt Mods — Mod merkezi ve ayarlar",
+        "nl": "MaxVolt Mods — Modhub en instellingen",
+        "hu": "MaxVolt Mods — Modközpont és beállítások",
+        "it": "MaxVolt Mods — Hub e impostazioni delle mod",
+        "ja": "MaxVolt Mods — MODハブと設定",
+        "ko": "MaxVolt Mods — 모드 허브 및 설정",
+        "ro": "MaxVolt Mods — Hub și setări pentru moduri"
+      },
+      "folder": "MaxVolt\\dist\\workshop\\hub",
+      "preview": "MaxVolt\\store\\hub_preview.png",
+      "tags": [
+        "Gameplay",
+        "BepInEx",
+        "Mod Loader"
+      ],
+      "texts": "MaxVolt\\store\\hub.{lang}.md",
+      "gallery": [
+        "MaxVolt\\store\\screens\\hub_menu.jpg",
+        "MaxVolt\\store\\screens\\hub_panel.jpg"
+      ],
+      "changeNote": "1.3.1: small bug fixes."
+    },
+    {
+      "key": "autosponsors",
+      "title": "Auto Sponsors — Sponsors on Autopilot",
+      "titles": {
+        "en": "Auto Sponsors — Sponsors on Autopilot",
+        "uk": "Auto Sponsors — Спонсори на автопілоті",
+        "ru": "Auto Sponsors — Спонсоры на автопилоте",
+        "fr": "Auto Sponsors — Sponsors en pilote automatique",
+        "de": "Auto Sponsors — Sponsoren auf Autopilot",
+        "es": "Auto Sponsors — Patrocinadores en piloto automático",
+        "pl": "Auto Sponsors — Sponsorzy na autopilocie",
+        "pt": "Auto Sponsors — Patrocinadores no piloto automático",
+        "zh": "Auto Sponsors — 赞助商自动管理",
+        "sv": "Auto Sponsors — Sponsorer på autopilot",
+        "tr": "Auto Sponsors — Otomatik pilotta sponsorlar",
+        "nl": "Auto Sponsors — Sponsors op de automatische piloot",
+        "hu": "Auto Sponsors — Szponzorok robotpilótán",
+        "it": "Auto Sponsors — Sponsor col pilota automatico",
+        "ja": "Auto Sponsors — スポンサーを自動管理",
+        "ko": "Auto Sponsors — 스폰서 자동 관리",
+        "ro": "Auto Sponsors — Sponsori pe pilot automat"
+      },
+      "folder": "MaxVolt\\dist\\workshop\\autosponsors",
+      "preview": "AutoSponsors\\store\\preview.png",
+      "tags": [
+        "Gameplay",
+        "BepInEx",
+        "Sponsors"
+      ],
+      "texts": "AutoSponsors\\store\\workshop.{lang}.md",
+      "requires": [
+        "hub"
+      ],
+      "gallery": [
+        "AutoSponsors\\store\\screens\\gallery1_offers.jpg",
+        "AutoSponsors\\store\\screens\\gallery2_signed.jpg",
+        "AutoSponsors\\store\\screens\\gallery3_quests.jpg"
+      ],
+      "changeNote": "1.0.2: clearer log when a sponsor device is already in use."
+    },
+    {
+      "key": "rewind",
+      "title": "Rewind — Save & Load Anytime",
+      "titles": {
+        "en": "Rewind — Save & Load Anytime",
+        "uk": "Rewind — Збереження й завантаження будь-коли",
+        "ru": "Rewind — Сохранение и загрузка в любой момент",
+        "fr": "Rewind — Sauvegarder et charger à tout moment",
+        "de": "Rewind — Jederzeit speichern und laden",
+        "es": "Rewind — Guarda y carga cuando quieras",
+        "pl": "Rewind — Zapis i wczytywanie w dowolnej chwili",
+        "pt": "Rewind — Salve e carregue a qualquer momento",
+        "zh": "Rewind — 随时存档与读档",
+        "sv": "Rewind — Spara och ladda när du vill",
+        "tr": "Rewind — İstediğin an kaydet ve yükle",
+        "nl": "Rewind — Altijd opslaan en laden",
+        "hu": "Rewind — Mentés és betöltés bármikor",
+        "it": "Rewind — Salva e carica quando vuoi",
+        "ja": "Rewind — いつでもセーブ＆ロード",
+        "ko": "Rewind — 언제든 저장 및 불러오기",
+        "ro": "Rewind — Salvează și încarcă oricând"
+      },
+      "folder": "MaxVolt\\dist\\workshop\\rewind",
+      "preview": "Rewind\\store\\preview.png",
+      "tags": [
+        "Gameplay",
+        "BepInEx",
+        "Saves"
+      ],
+      "texts": "Rewind\\store\\workshop.{lang}.md",
+      "requires": [
+        "hub"
+      ],
+      "gallery": [
+        "Rewind\\store\\screens\\gallery1_window.jpg",
+        "Rewind\\store\\screens\\gallery2_crash.jpg",
+        "Rewind\\store\\screens\\gallery3_settings.jpg"
+      ],
+      "changeNote": "1.0.2: the «Before load» copy is now also made when you load from the title screen and when Rewind brings a match back after a crash, so even that can be undone (F9 → Before load)"
+    },
+    {
+      "key": "playerforge",
+      "title": "Player Forge — Create & Edit Players",
+      "titles": {
+        "en": "Player Forge — Create & Edit Players",
+        "uk": "Player Forge — Створення та редагування гравців",
+        "ru": "Player Forge — Создание и редактирование игроков",
+        "fr": "Player Forge — Créer et modifier des joueurs",
+        "de": "Player Forge — Spieler erstellen und bearbeiten",
+        "es": "Player Forge — Crear y editar jugadores",
+        "pl": "Player Forge — Tworzenie i edycja graczy",
+        "pt": "Player Forge — Criar e editar jogadores",
+        "zh": "Player Forge — 创建和编辑选手",
+        "sv": "Player Forge — Skapa och redigera spelare",
+        "tr": "Player Forge — Oyuncu oluştur ve düzenle",
+        "nl": "Player Forge — Spelers maken en bewerken",
+        "hu": "Player Forge — Játékosok létrehozása és szerkesztése",
+        "it": "Player Forge — Crea e modifica giocatori",
+        "ja": "Player Forge — 選手の作成と編集",
+        "ko": "Player Forge — 선수 생성 및 편집",
+        "ro": "Player Forge — Creează și editează jucători"
+      },
+      "folder": "MaxVolt\\dist\\workshop\\playerforge",
+      "preview": "PlayerForge\\store\\preview.png",
+      "tags": [
+        "Gameplay",
+        "BepInEx",
+        "Players"
+      ],
+      "texts": "PlayerForge\\store\\workshop.{lang}.md",
+      "requires": [
+        "hub"
+      ],
+      "gallery": [
+        "PlayerForge\\store\\screens\\guide1.jpg",
+        "PlayerForge\\store\\screens\\guide2.jpg",
+        "PlayerForge\\store\\screens\\guide3.jpg",
+        "PlayerForge\\store\\screens\\guide4.jpg",
+        "PlayerForge\\store\\screens\\guide5.jpg",
+        "PlayerForge\\store\\screens\\guide6.jpg",
+        "PlayerForge\\store\\screens\\guide7.jpg"
+      ],
+      "changeNote": "1.1.0: new Edit tab - change any player in the career (your squad, academy, free agents or anyone through search), the player stays in their club. Exact date of birth instead of age. Fixes: long nicknames/names with non-Latin letters got a broken last letter in codes; a code with a word right after it (no space) was not recognised; photos without a person (landscapes) gave a tiny blurry crop, now a soft oval; country search lost the typing focus after one letter."
+    },
+    {
+      "key": "autoinbox",
+      "title": "Auto Inbox — Chat & Mail Without Routine",
+      "titles": {
+        "en": "Auto Inbox — Chat & Mail Without Routine",
+        "uk": "Auto Inbox — чат і пошта без рутини",
+        "ru": "Auto Inbox — чат и почта без рутины",
+        "de": "Auto Inbox — Chat & Post ohne Routine",
+        "fr": "Auto Inbox — Chat et courrier sans corvées",
+        "es": "Auto Inbox — Chat y correo sin rutina",
+        "pl": "Auto Inbox — czat i poczta bez rutyny",
+        "pt": "Auto Inbox — Chat e e-mail sem rotina",
+        "it": "Auto Inbox — Chat e posta senza routine",
+        "nl": "Auto Inbox — Chat en post zonder sleur",
+        "sv": "Auto Inbox — Chatt och post utan rutin",
+        "tr": "Auto Inbox — Rutinsiz sohbet ve posta",
+        "hu": "Auto Inbox — Chat és posta rutin nélkül",
+        "ro": "Auto Inbox — Chat și mail fără rutină",
+        "zh": "Auto Inbox — 聊天和邮件不再繁琐",
+        "ja": "Auto Inbox — チャットとメールの雑務を自動化",
+        "ko": "Auto Inbox — 채팅과 메일, 귀찮은 일은 자동으로"
+      },
+      "folder": "MaxVolt\\dist\\workshop\\autoinbox",
+      "preview": "AutoInbox\\store\\preview.png",
+      "tags": [
+        "Gameplay",
+        "BepInEx",
+        "Mail"
+      ],
+      "texts": "AutoInbox\\store\\workshop.{lang}.md",
+      "requires": [
+        "hub"
+      ],
+      "gallery": [
+        "AutoInbox\\store\\screens\\gallery1_journal.jpg",
+        "AutoInbox\\store\\screens\\gallery2_settings.jpg"
+      ],
+      "changeNote": "1.0.2: small bug fixes."
+    }
+  ]
+}
