@@ -15,12 +15,13 @@ namespace MaxVolt
 {
     // MaxVolt Mods — one hub for all MaxVolt mods.
     // Modules come from Steam Workshop subscriptions (steamapps\workshop\content\2749950\<id>\maxvolt.json)
-    // or from BepInEx\plugins\MaxVolt\modules\<id>\ (Nexus / manual install). The newest version wins.
+    // or from BepInEx\plugins\MaxVolt\modules\<id>\ (Nexus / manual install). The newest version wins, among the sources Allowed() accepts.
     [BepInPlugin("maxvolt.hub", "MaxVolt Mods", Version)]
     public class Hub : BasePlugin
     {
-        public const string Version = "1.3.1";
+        public const string Version = "1.3.2";
         public const string AppId = "2749950";
+        public const ulong HubWorkshopId = 3843785260;   // the hub's own Workshop item: the only trusted source of catalog.json
         internal static ManualLogSource L;
         internal static ConfigFile HubConfig;
         internal static ConfigEntry<bool> ShowToasts;
@@ -135,7 +136,7 @@ namespace MaxVolt
             Scan(LocalModulesDir, "local", found);
             Scan(WorkshopDir, "workshop", found);
 
-            var chosen = found.GroupBy(m => m.Id, StringComparer.OrdinalIgnoreCase)
+            var chosen = found.Where(Allowed).GroupBy(m => m.Id, StringComparer.OrdinalIgnoreCase)
                 .Select(g => g.OrderByDescending(m => m.ParsedVersion).ThenBy(m => m.Source == "workshop" ? 0 : 1).First());
 
             foreach (var man in chosen)
@@ -149,6 +150,33 @@ namespace MaxVolt
                 }
             }
         }
+
+        // Who may provide a module id from the Workshop (any subscribed item of the game is scanned):
+        // - an id of a published MaxVolt mod comes only from its own Workshop item (the catalog maps id -> item);
+        //   another item using that id (say "autosponsors" 9.9.9) is ignored, so it can't replace the real mod;
+        // - any other id belongs to the first Workshop item that published it (lowest item number); later copies
+        //   with the same id are ignored, so one author's module can't be replaced by another's either.
+        // The local modules folder is the player's own manual install and is trusted as it is.
+        static bool Allowed(ModuleManifest m)
+        {
+            if (m.Source != "workshop") return true;
+            ulong item = WorkshopItem(m.Folder);
+            var owner = Catalog.All.FirstOrDefault(e => string.Equals(e.Id, m.Id, StringComparison.OrdinalIgnoreCase));
+            if (owner != null)
+            {
+                if (item == owner.WorkshopId) return true;
+                L.LogWarning($"[module] ignored {m.Id} {m.Version} from Workshop item {item}: this id belongs to MaxVolt mod item {owner.WorkshopId}");
+                return false;
+            }
+            ulong first = _workshopIds.TryGetValue(m.Id, out var f) ? f : item;
+            if (item == first) return true;
+            L.LogWarning($"[module] ignored {m.Id} {m.Version} from Workshop item {item}: the id is already used by Workshop item {first}");
+            return false;
+        }
+
+        static readonly Dictionary<string, ulong> _workshopIds = new(StringComparer.OrdinalIgnoreCase);
+
+        internal static ulong WorkshopItem(string folder) => ulong.TryParse(Path.GetFileName(folder), out var id) ? id : 0;
 
         static void Scan(string root, string source, List<ModuleManifest> into)
         {
@@ -165,6 +193,11 @@ namespace MaxVolt
                         man.Folder = dir; man.Source = source;
                         if (string.IsNullOrEmpty(man.Id) || string.IsNullOrEmpty(man.Dll)) continue;
                         into.Add(man);
+                        if (source == "workshop")
+                        {
+                            ulong item = WorkshopItem(dir);
+                            if (!_workshopIds.TryGetValue(man.Id, out var prev) || item < prev) _workshopIds[man.Id] = item;
+                        }
                         L.LogInfo($"[module] found {man.Id} {man.Version} in {source}: {dir}");
                     }
                     catch (Exception e) { L.LogWarning($"[module] bad manifest {file}: {e.Message}"); }

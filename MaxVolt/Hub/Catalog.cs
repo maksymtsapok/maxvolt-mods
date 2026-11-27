@@ -54,7 +54,11 @@ namespace MaxVolt
             if (!string.IsNullOrEmpty(here)) yield return Path.Combine(here, "catalog.json");          // plugins\MaxVolt (launcher / Nexus)
             string[] dirs = Array.Empty<string>();
             try { if (Directory.Exists(Hub.WorkshopDir)) dirs = Directory.GetDirectories(Hub.WorkshopDir); } catch { }
-            foreach (var d in dirs) yield return Path.Combine(d, "hub", "catalog.json");                // the hub's Workshop item
+            // only the hub's own Workshop item: the catalog says which Workshop item owns each MaxVolt mod id, so a
+            // catalog.json shipped in somebody else's item must never count
+            foreach (var d in dirs)
+                if (string.Equals(Path.GetFileName(d), Hub.HubWorkshopId.ToString(), StringComparison.Ordinal))
+                    yield return Path.Combine(d, "hub", "catalog.json");
         }
 
         internal static (long version, Entry[] entries) Parse(string json, string baseDir = null)

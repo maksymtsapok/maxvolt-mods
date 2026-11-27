@@ -40,6 +40,8 @@ Build the hub first, the modules reference `MaxVolt.Hub.dll`. Player Forge also 
 
 A module is a class that implements `IModule` (see `MaxVolt/Hub/ModuleApi.cs`) plus a `maxvolt.json` next to the dll. Put both in `BepInEx\MaxVolt\modules\<id>\` and the hub shows it in the panel with its settings. Rewind is a small, readable example.
 
+Give your module an id of its own. From hub 1.3.2 a Workshop item can't take over an id that is already used: the ids of MaxVolt mods load only from their own Workshop items, and any other id belongs to the Workshop item that published it first. If you improved one of my mods, send it to me (an Issue or a pull request) and I'll ship it as an update.
+
 ## Contributing
 
 Bug reports and ideas are welcome in Issues or in the Workshop comments. Pull requests too: keep them small and say how you tested them in game.
