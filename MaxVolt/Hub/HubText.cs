@@ -156,5 +156,33 @@ namespace MaxVolt
         public static string NewModMany => N(1);
         public static string NewModHint => N(2);
         public static string NewModThanks => N(3);
+
+        // A module that is not a published MaxVolt mod (catalog): 0 short tag in the list, 1 note on its page
+        static readonly Dictionary<string, string[]> OtherT = new()
+        {
+            ["en"] = new[] { "other author", "Made by another author, not by MaxVolt. MaxVolt is not responsible for this mod: send questions and problems to its author." },
+            ["uk"] = new[] { "інший автор", "Мод іншого автора, не MaxVolt. MaxVolt не несе відповідальності за цей мод: питання й проблеми — до його автора." },
+            ["ru"] = new[] { "другой автор", "Мод другого автора, не MaxVolt. MaxVolt не несёт ответственности за этот мод: вопросы и проблемы — к его автору." },
+            ["fr"] = new[] { "autre auteur", "Mod d'un autre auteur, pas de MaxVolt. MaxVolt n'est pas responsable de ce mod : questions et problèmes à son auteur." },
+            ["de"] = new[] { "anderer Autor", "Mod eines anderen Autors, nicht von MaxVolt. MaxVolt ist für diese Mod nicht verantwortlich: Fragen und Probleme bitte an ihren Autor." },
+            ["es"] = new[] { "otro autor", "Mod de otro autor, no de MaxVolt. MaxVolt no se hace responsable de este mod: preguntas y problemas, a su autor." },
+            ["pl"] = new[] { "inny autor", "Mod innego autora, nie MaxVolt. MaxVolt nie odpowiada za ten mod: pytania i problemy kieruj do jego autora." },
+            ["pt"] = new[] { "outro autor", "Mod de outro autor, não do MaxVolt. O MaxVolt não se responsabiliza por este mod: dúvidas e problemas, fale com o autor dele." },
+            ["zh"] = new[] { "其他作者", "此模组由其他作者制作，并非 MaxVolt。MaxVolt 不对此模组负责：问题请联系其作者。" },
+            ["sv"] = new[] { "annan skapare", "Gjord av en annan skapare, inte av MaxVolt. MaxVolt ansvarar inte för den här modden: frågor och problem går till dess skapare." },
+            ["tr"] = new[] { "başka yapımcı", "Başka bir yapımcının modu, MaxVolt'un değil. MaxVolt bu moddan sorumlu değildir: soru ve sorunlar için yapımcısına yaz." },
+            ["hr"] = new[] { "drugi autor", "Mod drugog autora, ne MaxVolta. MaxVolt nije odgovoran za ovaj mod: pitanja i probleme šalji njegovu autoru." },
+            ["nl"] = new[] { "andere maker", "Gemaakt door een andere maker, niet door MaxVolt. MaxVolt is niet verantwoordelijk voor deze mod: vragen en problemen naar de maker." },
+            ["hu"] = new[] { "más szerző", "Más szerző modja, nem a MaxVolté. A MaxVolt nem felel ezért a modért: kérdésekkel és hibákkal a szerzőjét keresd." },
+            ["it"] = new[] { "altro autore", "Mod di un altro autore, non di MaxVolt. MaxVolt non è responsabile di questa mod: domande e problemi al suo autore." },
+            ["ja"] = new[] { "他の作者", "MaxVolt ではなく他の作者による MOD です。MaxVolt はこの MOD に責任を負いません。質問や不具合は作者へ。" },
+            ["kk"] = new[] { "басқа автор", "Бұл MaxVolt емес, басқа автордың моды. MaxVolt бұл мод үшін жауап бермейді: сұрақтар мен ақаулар — оның авторына." },
+            ["ko"] = new[] { "다른 제작자", "MaxVolt가 아닌 다른 제작자의 모드입니다. MaxVolt는 이 모드에 책임지지 않습니다. 문의와 문제는 제작자에게 보내 주세요." },
+            ["ro"] = new[] { "alt autor", "Mod al altui autor, nu al lui MaxVolt. MaxVolt nu răspunde pentru acest mod: întrebările și problemele merg la autorul lui." },
+            ["sk"] = new[] { "iný autor", "Mód iného autora, nie od MaxVolt. MaxVolt za tento mód nezodpovedá: otázky a problémy smeruj na jeho autora." },
+        };
+        static string O(int i) => (OtherT.TryGetValue(Hub.Lang, out var a) ? a : OtherT["en"])[i];
+        public static string OtherAuthorTag => O(0);
+        public static string OtherAuthorNote => O(1);
     }
 }

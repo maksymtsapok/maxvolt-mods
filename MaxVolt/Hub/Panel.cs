@@ -111,7 +111,8 @@ namespace MaxVolt
                 int idx = i;
                 var (man, ctx, _) = mods[i];
                 string dot = ctx.Enabled.Value ? "<color=#4db06b>●</color>" : "<color=#5a616f>●</color>";
-                var b = Ui.Button(_list.transform, $"{dot}  {man.Name.Get(Hub.Lang)}", i == _selected ? Ui.CardHover : Ui.Card, 19,
+                string tag = Hub.IsMaxVolt(man) ? "" : $"\n<size=13><color=#9ea8b8>      {HubText.OtherAuthorTag}</color></size>";
+                var b = Ui.Button(_list.transform, $"{dot}  {man.Name.Get(Hub.Lang)}{tag}", i == _selected ? Ui.CardHover : Ui.Card, 19,
                     () => { _selected = idx; RenderList(); RenderDetail(); });
                 b.label.alignment = TextAlignmentOptions.Left;
                 b.label.margin = new Vector4(14, 0, 8, 0);
@@ -178,6 +179,17 @@ namespace MaxVolt
             {
                 var d = Ui.Text(Sized(Ui.Rect("Desc", _detail.transform), 66).transform, desc, 17, TextAlignmentOptions.TopLeft, Ui.Muted);
                 d.enableWordWrapping = true;
+            }
+            if (!Hub.IsMaxVolt(man))
+            {
+                var note = Ui.Text(Sized(Ui.Rect("OtherAuthor", _detail.transform), 50).transform, HubText.OtherAuthorNote, 16, TextAlignmentOptions.TopLeft, new Color(1f, 0.85f, 0.6f, 1f));
+                note.enableWordWrapping = true;
+                ulong item = man.Source == "workshop" ? Hub.WorkshopItem(man.Folder) : 0;
+                if (item != 0)
+                {
+                    var open = Ui.Button(_detail.transform, HubText.OpenWorkshop, Ui.Card, 17, () => Application.OpenURL($"steam://url/CommunityFilePage/{item}"));
+                    Sized(open.go, 40);
+                }
             }
 
             Row(HubText.ModSwitch, null, () => ctx.Enabled.Value, v => { ctx.Enabled.Value = v; Hub.L.LogInfo($"[ui] {man.Id} enabled = {v}"); RenderList(); }, rerender: true);

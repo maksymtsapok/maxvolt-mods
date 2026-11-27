@@ -19,7 +19,7 @@ namespace MaxVolt
     [BepInPlugin("maxvolt.hub", "MaxVolt Mods", Version)]
     public class Hub : BasePlugin
     {
-        public const string Version = "1.3.2";
+        public const string Version = "1.3.3";
         public const string AppId = "2749950";
         public const ulong HubWorkshopId = 3843785260;   // the hub's own Workshop item: the only trusted source of catalog.json
         internal static ManualLogSource L;
@@ -173,6 +173,10 @@ namespace MaxVolt
             L.LogWarning($"[module] ignored {m.Id} {m.Version} from Workshop item {item}: the id is already used by Workshop item {first}");
             return false;
         }
+
+        /// <summary>A published MaxVolt mod (its id is in the catalog). Anything else is shown as a mod by another author.</summary>
+        internal static bool IsMaxVolt(ModuleManifest m) =>
+            Catalog.All.Any(e => string.Equals(e.Id, m.Id, StringComparison.OrdinalIgnoreCase));
 
         static readonly Dictionary<string, ulong> _workshopIds = new(StringComparer.OrdinalIgnoreCase);
 
