@@ -66,6 +66,15 @@
 !/PlayerForge/store/guide/make_guide.py
 !/PlayerForge/store/guide/img/*
 
+# Cash Menu
+!/CashMenu/src/*.cs
+!/CashMenu/src/*.csproj
+!/CashMenu/maxvolt.json
+!/CashMenu/store/make_texts.py
+!/CashMenu/store/workshop.*.md
+!/CashMenu/store/preview.png
+!/CashMenu/store/screens/*.jpg
+
 # never, even if matched above
 **/bin/
 **/obj/

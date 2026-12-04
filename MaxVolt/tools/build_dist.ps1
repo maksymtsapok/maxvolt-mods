@@ -15,7 +15,8 @@ $Modules = @(
     @{ id = "rewind";       Name = "Rewind";       Proj = "$Mods\Rewind\src\Rewind.csproj";       Dll = "MaxVolt.Rewind.dll" },
     # Player Forge also ships the background-removal runtime and model in a "cutout" folder
     @{ id = "playerforge";  Name = "PlayerForge";  Proj = "$Mods\PlayerForge\src\PlayerForge.csproj"; Dll = "MaxVolt.PlayerForge.dll"; Extra = "cutout" },
-    @{ id = "autoinbox";    Name = "AutoInbox";    Proj = "$Mods\AutoInbox\AutoInbox.csproj";       Dll = "MaxVolt.AutoInbox.dll" }
+    @{ id = "autoinbox";    Name = "AutoInbox";    Proj = "$Mods\AutoInbox\AutoInbox.csproj";       Dll = "MaxVolt.AutoInbox.dll" },
+    @{ id = "cashmenu";     Name = "CashMenu";     Proj = "$Mods\CashMenu\src\CashMenu.csproj";     Dll = "MaxVolt.CashMenu.dll" }
 )
 
 # 1. Release builds (no dev hotkeys, no DEVDUMP / DEVTEST code)

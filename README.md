@@ -9,6 +9,7 @@ The source code of my mods for [Esports Manager 2026](https://store.steampowered
 | **Rewind** | Save the career any time (F5), load it back in seconds (F9), a copy before every match | [link](https://steamcommunity.com/sharedfiles/filedetails/?id=3844111012) |
 | **Player Forge** | Create any player right in the career (F7), edit existing ones, share players with a short code | [link](https://steamcommunity.com/sharedfiles/filedetails/?id=3844413722) |
 | **Auto Inbox** | No spam or scout pitches; tickets, hotels, lawsuits, OK-only letters and free money handled for you | [link](https://steamcommunity.com/sharedfiles/filedetails/?id=3845502055) |
+| **Cash Menu** | Money cheat menu (F2): add or set any club or academy budget, off by default, Steam achievements toggle | [link](https://steamcommunity.com/sharedfiles/filedetails/?id=3850325809) |
 
 If you just want to play with them, subscribe on the Workshop. This repository is for people who want to read the code, fix something or build their own module.
 
@@ -20,7 +21,7 @@ MaxVolt/Launcher   MaxVolt.cmd, the Steam launch line that starts the game with 
 MaxVolt/Uploader   the Workshop uploader (Steamworks.NET), items.json lists the items
 MaxVolt/tools      build_dist.ps1 (release packages) and helper scripts for the store texts
 MaxVolt/licenses   third-party licences and the patch to Il2CppInterop for Unity 6000.5
-AutoSponsors, AutoInbox, Rewind/src, PlayerForge/src   the modules
+AutoSponsors, AutoInbox, Rewind/src, PlayerForge/src, CashMenu/src   the modules
 */store            Workshop descriptions in 17 languages, previews and screenshots
 ```
 

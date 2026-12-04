@@ -1,4 +1,4 @@
-{
+﻿{
   "root": "C:\\Users\\User\\Desktop\\Розробка\\MaxVolt\\Моди",
   "idsFile": "MaxVolt\\store\\workshop_ids.json",
   "changeNote": "1.0.0: first release",
@@ -37,7 +37,7 @@
         "MaxVolt\\store\\screens\\hub_menu.jpg",
         "MaxVolt\\store\\screens\\hub_panel.jpg"
       ],
-      "changeNote": "1.3.3: mods by other authors are marked in the panel. Another Workshop item can no longer replace a MaxVolt mod."
+      "changeNote": "1.3.3 (catalog): new MaxVolt mod Cash Menu in the panel."
     },
     {
       "key": "autosponsors",
@@ -201,6 +201,45 @@
         "AutoInbox\\store\\screens\\gallery2_settings.jpg"
       ],
       "changeNote": "1.0.2: small bug fixes."
+    },
+    {
+      "key": "cashmenu",
+      "title": "Cash Menu — Money Cheat Menu",
+      "titles": {
+        "en": "Cash Menu — Money Cheat Menu",
+        "uk": "Cash Menu — чит-меню на гроші",
+        "ru": "Cash Menu — чит-меню на деньги",
+        "de": "Cash Menu — Geld-Cheatmenü",
+        "fr": "Cash Menu — Menu de triche pour l'argent",
+        "es": "Cash Menu — Menú de trucos de dinero",
+        "pl": "Cash Menu — cheat menu na pieniądze",
+        "pt": "Cash Menu — Menu de trapaça de dinheiro",
+        "it": "Cash Menu — Menu trucchi per i soldi",
+        "nl": "Cash Menu — Cheatmenu voor geld",
+        "sv": "Cash Menu — Fuskmeny för pengar",
+        "tr": "Cash Menu — Para hile menüsü",
+        "hu": "Cash Menu — Pénz csalómenü",
+        "ro": "Cash Menu — Meniu de trișat pentru bani",
+        "zh": "Cash Menu — 资金作弊菜单",
+        "ja": "Cash Menu — 資金チートメニュー",
+        "ko": "Cash Menu — 자금 치트 메뉴"
+      },
+      "folder": "MaxVolt\\dist\\workshop\\cashmenu",
+      "preview": "CashMenu\\store\\preview.png",
+      "tags": [
+        "Gameplay",
+        "BepInEx",
+        "Cheats"
+      ],
+      "texts": "CashMenu\\store\\workshop.{lang}.md",
+      "requires": [
+        "hub"
+      ],
+      "gallery": [
+        "CashMenu\\store\\screens\\gallery1_window.jpg",
+        "CashMenu\\store\\screens\\gallery2_finances.jpg"
+      ],
+      "changeNote": "1.0.0: first release"
     }
   ]
 }

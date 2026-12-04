@@ -7,7 +7,7 @@
 import json, os, datetime
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 IDS = json.load(open(os.path.join(ROOT, "MaxVolt", "store", "workshop_ids.json"), encoding="utf-8-sig"))
-MODULES = [("autosponsors", "AutoSponsors"), ("rewind", "Rewind"), ("playerforge", "PlayerForge"), ("autoinbox", "AutoInbox")]
+MODULES = [("autosponsors", "AutoSponsors"), ("rewind", "Rewind"), ("playerforge", "PlayerForge"), ("autoinbox", "AutoInbox"), ("cashmenu", "CashMenu")]
 VERSION = int(datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%d%H"))   # newer catalog wins when several are found
 
 # small covers for the hub's new-mod window: Hub/covers/<id>.png, made from each module's Workshop preview
