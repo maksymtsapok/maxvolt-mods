@@ -7,6 +7,14 @@ A MaxVolt Mods az összes EM26-modom alapja. Önmagában nem változtat a játé
 [code]"..\..\workshop\content\2749950\{HUB_ID}\MaxVolt.cmd" %command%[/code]
 3. Ennyi. Az első indítás kicsit tovább tart, utána minden a megszokott.
 
+## Mit csinál a MaxVolt.cmd
+
+1. Átmásolja a modbetöltőt (BepInEx) és a hubot ennek az elemnek a mappájából a játék mappájába, vagy frissíti őket.
+2. Ellenőrzi a játék verzióját. Ha a játék már frissült, de a modok még nem, modok nélkül indítja a játékot, hogy ne omoljon össze.
+3. Elindítja a játékot.
+
+Nem csatlakozik az internethez, és semmit sem módosít a játék mappáján kívül. Egyszerű szövegfájl: jobb gomb, megnyitás Jegyzettömbbel, és minden sora látható. Ugyanez a fájl elérhető itt: [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/MaxVolt.cmd).
+
 ## Mi van benne
 
 - MAXVOLT MODS menüpont a főmenüben: a modok listája, mindegyiknek saját kapcsolóval és beállításokkal.

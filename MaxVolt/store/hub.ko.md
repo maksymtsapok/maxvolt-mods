@@ -7,6 +7,14 @@ MaxVolt Mods는 EM26용으로 만드는 모든 모드의 기반입니다. 그 �
 [code]"..\..\workshop\content\2749950\{HUB_ID}\MaxVolt.cmd" %command%[/code]
 3. 끝. 첫 실행은 조금 오래 걸리고, 그 뒤로는 평소와 같습니다.
 
+## MaxVolt.cmd가 하는 일
+
+1. 모드 로더(BepInEx)와 허브를 이 아이템 폴더에서 게임 폴더로 복사하거나 업데이트합니다.
+2. 게임 버전을 확인합니다. 게임은 업데이트됐는데 모드가 아직이면, 튕기지 않도록 모드 없이 게임을 시작합니다.
+3. 게임을 시작합니다.
+
+인터넷에 접속하지 않으며 게임 폴더 밖은 아무것도 바꾸지 않습니다. 일반 텍스트 파일이라 우클릭 후 메모장으로 열면 모든 줄을 볼 수 있습니다. 같은 파일이 [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/MaxVolt.cmd)에도 있습니다.
+
 ## 구성
 
 - 메인 메뉴의 MAXVOLT MODS 항목: 모드 목록과 모드별 스위치, 설정.

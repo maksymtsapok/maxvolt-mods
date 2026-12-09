@@ -7,6 +7,14 @@ MaxVolt Mods 是我所有 EM26 模组的基础。它本身不改变游戏：负�
 [code]"..\..\workshop\content\2749950\{HUB_ID}\MaxVolt.cmd" %command%[/code]
 3. 完成。第一次启动稍慢，之后一切照常。
 
+## MaxVolt.cmd 做什么
+
+1. 把模组加载器（BepInEx）和 Hub 从本物品的文件夹复制到游戏文件夹，或更新它们。
+2. 检查游戏版本。如果游戏已更新而模组还没更新，就不带模组启动游戏，避免崩溃。
+3. 启动游戏。
+
+它不联网，也不改动游戏文件夹以外的任何内容。它只是一个纯文本文件：右键用记事本打开，每一行都能看到。同一个文件也在 [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/MaxVolt.cmd) 上。
+
 ## 包含内容
 
 - 主菜单中的 MAXVOLT MODS 入口：模组列表，每个模组都有自己的开关和设置。

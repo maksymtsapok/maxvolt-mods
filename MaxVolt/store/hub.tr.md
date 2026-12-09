@@ -7,6 +7,14 @@ MaxVolt Mods, EM26 için yaptığım tüm modların temeli. Tek başına oyunu d
 [code]"..\..\workshop\content\2749950\{HUB_ID}\MaxVolt.cmd" %command%[/code]
 3. Bu kadar. İlk açılış biraz uzun sürer, sonrası her zamanki gibi.
 
+## MaxVolt.cmd ne yapar
+
+1. Mod yükleyiciyi (BepInEx) ve hub'ı bu öğenin klasöründen oyun klasörüne kopyalar ya da günceller.
+2. Oyun sürümünü kontrol eder. Oyun güncellenmiş ama modlar henüz güncellenmemişse, çökmemesi için oyunu modsuz başlatır.
+3. Oyunu başlatır.
+
+İnternete bağlanmaz ve oyun klasörü dışında hiçbir şeyi değiştirmez. Düz bir metin dosyasıdır: sağ tıkla, Not Defteri ile aç, her satırı görünür. Aynı dosya [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/MaxVolt.cmd) üzerinde de var.
+
 ## İçinde ne var
 
 - Ana menüde MAXVOLT MODS girişi: modların listesi, her birinin kendi düğmesi ve ayarları.

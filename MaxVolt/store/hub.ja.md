@@ -7,6 +7,14 @@ MaxVolt Mods は、EM26 向けに作っている MOD すべての土台です。
 [code]"..\..\workshop\content\2749950\{HUB_ID}\MaxVolt.cmd" %command%[/code]
 3. 以上。初回起動は少し時間がかかりますが、その後はいつもどおりです。
 
+## MaxVolt.cmd がすること
+
+1. Modローダー（BepInEx）とハブを、このアイテムのフォルダーからゲームフォルダーへコピー、または更新します。
+2. ゲームのバージョンを確認します。ゲームだけが更新されてModがまだの場合は、クラッシュしないようModなしで起動します。
+3. ゲームを起動します。
+
+インターネットには接続せず、ゲームフォルダーの外は何も変更しません。ただのテキストファイルなので、右クリックしてメモ帳で開けば全行を確認できます。同じファイルは [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/MaxVolt.cmd) にもあります。
+
 ## 中身
 
 - メインメニューに MAXVOLT MODS の項目：MOD の一覧と、MOD ごとのスイッチ・設定。

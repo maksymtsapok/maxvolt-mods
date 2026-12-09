@@ -7,6 +7,14 @@ MaxVolt Mods to podstawa wszystkich moich modów do EM26. Sama w sobie gry nie z
 [code]"..\..\workshop\content\2749950\{HUB_ID}\MaxVolt.cmd" %command%[/code]
 3. I tyle. Pierwsze uruchomienie trwa trochę dłużej, potem wszystko jak zwykle.
 
+## Co robi MaxVolt.cmd
+
+1. Kopiuje loader modów (BepInEx) i hub z folderu tego przedmiotu do folderu gry albo je aktualizuje.
+2. Sprawdza wersję gry. Jeśli gra została zaktualizowana, a mody jeszcze nie, uruchamia grę bez modów, żeby się nie wysypała.
+3. Uruchamia grę.
+
+Nie łączy się z internetem i nie zmienia niczego poza folderem gry. To zwykły plik tekstowy: prawy przycisk, otwórz w Notatniku i widać każdą linijkę. Ten sam plik jest na [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/MaxVolt.cmd).
+
 ## Co jest w środku
 
 - Pozycja MAXVOLT MODS w menu głównym: lista modów, każdy z własnym przełącznikiem i ustawieniami.

@@ -37,7 +37,7 @@
         "MaxVolt\\store\\screens\\hub_menu.jpg",
         "MaxVolt\\store\\screens\\hub_panel.jpg"
       ],
-      "changeNote": "1.3.3 (catalog): new MaxVolt mod Cash Menu in the panel."
+      "changeNote": "1.3.3 (launcher): after a game update the game now starts without mods instead of crashing, until the MaxVolt update is out. The page now explains what MaxVolt.cmd does."
     },
     {
       "key": "autosponsors",
