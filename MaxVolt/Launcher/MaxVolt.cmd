@@ -38,16 +38,21 @@ if exist "%GAME%BepInEx\core\BepInEx.Unity.IL2CPP.dll" (
     robocopy "%SRC%kit" "%GAME%." /E /R:1 /W:1 /NJH /NJS /NFL /NDL /NP >>"%LOG%"
 )
 if %ERRORLEVEL% LSS 8 (>"%MARK%" echo %KITVER%) else (>>"%LOG%" echo loader copy failed: %ERRORLEVEL%)
+rem a new loader from the MaxVolt update replaces any automatic repair: forget its notes
+del "%STATE%\autofix-failed.txt" "%STATE%\autofix-pending.txt" >nul 2>&1
 
 :hub
 if not exist "%GAME%BepInEx\plugins\MaxVolt" mkdir "%GAME%BepInEx\plugins\MaxVolt" >nul 2>&1
 copy /Y "%SRC%hub\MaxVolt.Hub.dll" "%GAME%BepInEx\plugins\MaxVolt\MaxVolt.Hub.dll" >>"%LOG%" 2>&1
 
-rem --- game version guard ---
+rem --- game version guard and automatic repair ---
 rem The loader fits one exact build of the game: on any other build the game crashes on start.
 rem game-build.txt = MD5 of the GameAssembly.dll the loader was made for. If the game has another one
-rem (the game was updated, the MaxVolt update is not out yet), this start goes without mods. No files are changed,
-rem so mods come back on their own with the next MaxVolt update.
+rem (the game was updated, the MaxVolt update is not out yet), regen\regen.ps1 adapts the loader to it once
+rem (about a minute, a small window shows it). It runs only when the Unity engine of the game is the same as
+rem the loader was made for (unity-build.txt), because the loader itself is patched for that Unity version.
+rem If the repair fails, or the first start after it does not reach the mod loader, the game starts without mods
+rem (no new attempts) until the MaxVolt update is out.
 rem Only for our own loader (kit-version.txt is there). If the MD5 can't be read, the game starts with mods as usual.
 if not exist "%MARK%" goto start
 set "WANT="
@@ -63,11 +68,61 @@ if not defined HAVE (
     goto start
 )
 set "HAVE=%HAVE: =%"
+
+rem a repair that already failed for this game build: no new attempt
+set "FAILED="
+if exist "%STATE%\autofix-failed.txt" set /p FAILED=<"%STATE%\autofix-failed.txt"
+if /i "%FAILED%"=="%HAVE%" (
+    >>"%LOG%" echo the automatic repair did not work for this game version - starting WITHOUT mods until MaxVolt Mods is updated
+    goto nomods
+)
+
+rem the first start after a repair: did the mod loader come up that time?
+set "PENDING="
+if exist "%STATE%\autofix-pending.txt" set /p PENDING=<"%STATE%\autofix-pending.txt"
+if not defined PENDING goto compare
+del "%STATE%\autofix-pending.txt" >nul 2>&1
+if /i not "%PENDING%"=="%HAVE%" goto compare
+findstr /c:"Chainloader startup complete" "%GAME%BepInEx\LogOutput.log" >nul 2>&1
+if not errorlevel 1 (
+    >>"%LOG%" echo the first start after the automatic repair went well
+    goto compare
+)
+>"%STATE%\autofix-failed.txt" echo %HAVE%
+>>"%LOG%" echo the first start after the automatic repair failed - starting WITHOUT mods until MaxVolt Mods is updated
+goto nomods
+
+:compare
 if /i "%HAVE%"=="%WANT%" (
     >>"%LOG%" echo game version ok
     goto start
 )
->>"%LOG%" echo the game was updated: %HAVE%, loader made for %WANT% - starting WITHOUT mods until MaxVolt Mods is updated
+>>"%LOG%" echo the game was updated: %HAVE%, loader made for %WANT%
+
+set "UWANT="
+if exist "%STATE%\unity-build.txt" set /p UWANT=<"%STATE%\unity-build.txt"
+set "UHAVE="
+pushd "%GAME%"
+for /f "delims=" %%H in ('certutil -hashfile UnityPlayer.dll MD5 2^>nul ^| findstr /r /i /c:"^[0-9a-f][0-9a-f ]*$"') do set "UHAVE=%%H"
+popd
+if defined UHAVE set "UHAVE=%UHAVE: =%"
+if not defined UWANT goto norepair
+if /i not "%UHAVE%"=="%UWANT%" goto norepair
+if not exist "%SRC%regen\regen.ps1" goto norepair
+
+>>"%LOG%" echo starting the automatic repair
+powershell -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "%SRC%regen\regen.ps1" -Game "%GAME%." -State "%STATE%" -Have "%HAVE%"
+if errorlevel 1 (
+    >"%STATE%\autofix-failed.txt" echo %HAVE%
+    >>"%LOG%" echo the automatic repair failed - starting WITHOUT mods until MaxVolt Mods is updated
+    goto nomods
+)
+>>"%LOG%" echo the automatic repair is done - starting with mods
+goto start
+
+:norepair
+>>"%LOG%" echo no automatic repair: another Unity version or no repair tools - starting WITHOUT mods until MaxVolt Mods is updated
+:nomods
 rem the mod loader (winhttp.dll) sees this variable and stays off for this start only
 set "DOORSTOP_DISABLE=1"
 

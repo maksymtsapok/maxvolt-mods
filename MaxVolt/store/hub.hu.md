@@ -10,10 +10,10 @@ A MaxVolt Mods az összes EM26-modom alapja. Önmagában nem változtat a játé
 ## Mit csinál a MaxVolt.cmd
 
 1. Átmásolja a modbetöltőt (BepInEx) és a hubot ennek az elemnek a mappájából a játék mappájába, vagy frissíti őket.
-2. Ellenőrzi a játék verzióját. Ha a játék már frissült, de a modok még nem, modok nélkül indítja a játékot, hogy ne omoljon össze.
+2. Ellenőrzi a játék verzióját. Ha a játék már frissült, de a modok még nem, magától hozzáigazítja a modbetöltőt az új verzióhoz: egyszer, kb. egy percig, ezt egy kis ablak mutatja. Csak az ezzel a tétellel érkező eszközöket használja (regen mappa), és semmit sem tölt le. Ha ez nem sikerül, a játék modok nélkül indul, hogy ne omoljon össze, amíg a modok nem frissülnek.
 3. Elindítja a játékot.
 
-Nem csatlakozik az internethez, és semmit sem módosít a játék mappáján kívül. Egyszerű szövegfájl: jobb gomb, megnyitás Jegyzettömbbel, és minden sora látható. Ugyanez a fájl elérhető itt: [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/MaxVolt.cmd).
+Nem csatlakozik az internethez, és semmit sem módosít a játék mappáján kívül. Egyszerű szövegfájl: jobb gomb, megnyitás Jegyzettömbbel, és minden sora látható. Ugyanez a fájl elérhető itt: [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/MaxVolt.cmd). Ugyanez igaz a regen\regen.ps1 fájlra, ez is elérhető itt: [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/regen/regen.ps1).
 
 ## Mi van benne
 

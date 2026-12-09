@@ -10,10 +10,10 @@ MaxVolt Mods is the base for all my EM26 mods. On its own it doesn't change the 
 ## What MaxVolt.cmd does
 
 1. Copies the mod loader (BepInEx) and the hub from this item's folder into the game folder, or updates them.
-2. Checks the game version. If the game was updated and the mods weren't yet, it starts the game without mods so it doesn't crash.
+2. Checks the game version. If the game was updated and the mods weren't yet, it adapts the mod loader to the new version by itself: once, about a minute, a small window shows it. It uses only tools that come with this item (the regen folder) and downloads nothing. If that doesn't work, the game starts without mods so it doesn't crash, until the mods are updated.
 3. Starts the game.
 
-It doesn't go online and changes nothing outside the game folder. It's a plain text file: right click, open in Notepad, and every line is there. The same file is on [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/MaxVolt.cmd).
+It doesn't go online and changes nothing outside the game folder. It's a plain text file: right click, open in Notepad, and every line is there. The same file is on [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/MaxVolt.cmd). The same goes for regen\regen.ps1, also on [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/regen/regen.ps1).
 
 ## What's inside
 

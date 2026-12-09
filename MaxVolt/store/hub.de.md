@@ -10,10 +10,10 @@ MaxVolt Mods ist die Basis für alle meine Mods zu EM26. Allein ändert es nicht
 ## Was MaxVolt.cmd macht
 
 1. Kopiert den Mod-Loader (BepInEx) und den Hub aus dem Ordner dieses Objekts in den Spielordner oder aktualisiert sie.
-2. Prüft die Spielversion. Wurde das Spiel aktualisiert, die Mods aber noch nicht, startet es das Spiel ohne Mods, damit es nicht abstürzt.
+2. Prüft die Spielversion. Wurde das Spiel aktualisiert, die Mods aber noch nicht, passt es den Mod-Loader selbst an die neue Version an: einmalig, etwa eine Minute, ein kleines Fenster zeigt es an. Dabei nutzt es nur Werkzeuge, die mit diesem Artikel kommen (Ordner regen), und lädt nichts herunter. Klappt das nicht, startet das Spiel ohne Mods, damit es nicht abstürzt, bis die Mods aktualisiert sind.
 3. Startet das Spiel.
 
-Die Datei geht nicht ins Internet und ändert nichts außerhalb des Spielordners. Es ist eine einfache Textdatei: Rechtsklick, im Editor öffnen, und jede Zeile ist zu sehen. Dieselbe Datei liegt auf [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/MaxVolt.cmd).
+Die Datei geht nicht ins Internet und ändert nichts außerhalb des Spielordners. Es ist eine einfache Textdatei: Rechtsklick, im Editor öffnen, und jede Zeile ist zu sehen. Dieselbe Datei liegt auf [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/MaxVolt.cmd). Dasselbe gilt für regen\regen.ps1, ebenfalls auf [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/regen/regen.ps1).
 
 ## Was drin ist
 

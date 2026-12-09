@@ -18,6 +18,7 @@
 !/MaxVolt/Uploader/items.json
 !/MaxVolt/Uploader/steam_appid.txt
 !/MaxVolt/Launcher/MaxVolt.cmd
+!/MaxVolt/Launcher/regen/regen.ps1
 !/MaxVolt/tools/*.py
 !/MaxVolt/tools/*.ps1
 !/MaxVolt/store/hub.*.md

@@ -10,10 +10,10 @@ MaxVolt Mods は、EM26 向けに作っている MOD すべての土台です。
 ## MaxVolt.cmd がすること
 
 1. Modローダー（BepInEx）とハブを、このアイテムのフォルダーからゲームフォルダーへコピー、または更新します。
-2. ゲームのバージョンを確認します。ゲームだけが更新されてModがまだの場合は、クラッシュしないようModなしで起動します。
+2. ゲームのバージョンを確認します。ゲームだけが更新されてModがまだの場合は、Modローダーを新しいバージョンに自動で合わせます。1回だけ、約1分で、小さなウィンドウが表示されます。このアイテムに同梱のツール（regenフォルダー）だけを使い、何もダウンロードしません。うまくいかなかった場合は、Modが更新されるまでクラッシュしないようModなしで起動します。
 3. ゲームを起動します。
 
-インターネットには接続せず、ゲームフォルダーの外は何も変更しません。ただのテキストファイルなので、右クリックしてメモ帳で開けば全行を確認できます。同じファイルは [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/MaxVolt.cmd) にもあります。
+インターネットには接続せず、ゲームフォルダーの外は何も変更しません。ただのテキストファイルなので、右クリックしてメモ帳で開けば全行を確認できます。同じファイルは [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/MaxVolt.cmd) にもあります。 regen\regen.ps1 も同様で、[GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/regen/regen.ps1) にあります。
 
 ## 中身
 

@@ -364,9 +364,21 @@ namespace MaxVolt
             Hub.L.LogInfo($"[ui] MaxVolt Mods menu item added after '{original?.text}' ({anchor.name}: {types}) in {Path(parent)}");
             // the title screen is up: the right moment to say why the mods are paused (once per start)
             if (Hub.GameUpdated && !_toldGameUpdated) { _toldGameUpdated = true; Toasts.Show("MaxVolt Mods", HubText.GameUpdated, 25f); }
-            else NewMods.Notify();
+            else
+            {
+                NewMods.Notify();
+                // a mod that could not start (the others work): say which one, once per start
+                if (Hub.Failed.Count > 0 && !_toldFailed)
+                {
+                    _toldFailed = true;
+                    var names = new System.Collections.Generic.List<string>();
+                    foreach (var (man, _) in Hub.Failed) names.Add(man.Name.Get(Hub.Lang));
+                    Toasts.Show("MaxVolt Mods", HubText.Failed + ": " + string.Join(", ", names), 15f);
+                }
+            }
         }
         static bool _toldGameUpdated;
+        static bool _toldFailed;
 
         static string Path(Transform t)
         {

@@ -259,7 +259,16 @@ namespace MaxVolt
             ctx.Enabled = HubConfig.Bind("Modules", man.Id, true, $"Turn {man.Name.Get("en")} on or off (also in the MaxVolt Mods panel).");
             ctx.Notifications = HubConfig.Bind("Notifications", man.Id, true, $"On-screen notifications from {man.Name.Get("en")} (also in the MaxVolt Mods panel).");
             var module = (IModule)Activator.CreateInstance(type);
-            module.Load(ctx);
+            try { module.Load(ctx); }
+            catch
+            {
+                // A module that failed half way (say, a game function it patches is gone after a game update) may have
+                // patched some functions already. Take all its patches out, so a broken mod changes nothing in the game;
+                // the other mods go on as usual. The panel lists it as "Failed to load" and a toast says so.
+                try { ctx.Harmony.UnpatchSelf(); L.LogWarning($"[module] {man.Id}: its patches were removed"); }
+                catch (Exception u) { L.LogError($"[module] {man.Id}: could not remove its patches: {u.Message}"); }
+                throw;
+            }
             Modules.Add((man, ctx, module));
             L.LogInfo($"[module] loaded {man.Id} {man.Version} from {man.Source}");
         }

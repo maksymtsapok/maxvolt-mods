@@ -10,10 +10,10 @@ MaxVolt Mods 是我所有 EM26 模组的基础。它本身不改变游戏：负�
 ## MaxVolt.cmd 做什么
 
 1. 把模组加载器（BepInEx）和 Hub 从本物品的文件夹复制到游戏文件夹，或更新它们。
-2. 检查游戏版本。如果游戏已更新而模组还没更新，就不带模组启动游戏，避免崩溃。
+2. 检查游戏版本。如果游戏已更新而模组还没更新，它会自动让模组加载器适配新版本：只需一次，大约一分钟，会有一个小窗口显示进度。它只使用本物品自带的工具（regen 文件夹），不下载任何东西。如果适配失败，就不带模组启动游戏，避免崩溃，直到模组更新。
 3. 启动游戏。
 
-它不联网，也不改动游戏文件夹以外的任何内容。它只是一个纯文本文件：右键用记事本打开，每一行都能看到。同一个文件也在 [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/MaxVolt.cmd) 上。
+它不联网，也不改动游戏文件夹以外的任何内容。它只是一个纯文本文件：右键用记事本打开，每一行都能看到。同一个文件也在 [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/MaxVolt.cmd) 上。 regen\regen.ps1 也是如此，同样在 [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/regen/regen.ps1) 上。
 
 ## 包含内容
 

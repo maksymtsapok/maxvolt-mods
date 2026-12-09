@@ -57,6 +57,9 @@ $kitVersion = "1.0.1-$($hash.Substring(0,8))"
 New-Item -ItemType Directory -Force "$Kit\BepInEx\MaxVolt" | Out-Null
 $gameBuild = (Get-FileHash "$Game\GameAssembly.dll" -Algorithm MD5).Hash.ToLowerInvariant()
 Set-Content "$Kit\BepInEx\MaxVolt\game-build.txt" $gameBuild -NoNewline -Encoding ascii
+# the Unity engine the kit's patched loader was made for: MaxVolt.cmd repairs the interop by itself only on this one
+$unityBuild = (Get-FileHash "$Game\UnityPlayer.dll" -Algorithm MD5).Hash.ToLowerInvariant()
+Set-Content "$Kit\BepInEx\MaxVolt\unity-build.txt" $unityBuild -NoNewline -Encoding ascii
 
 # 3. Workshop item: MaxVolt Mods (hub)
 $H = "$Dist\workshop\hub"
@@ -64,6 +67,24 @@ New-Item -ItemType Directory -Force "$H\hub" | Out-Null
 Copy-Item $HubDll, $Catalog "$H\hub\" -Force
 robocopy "$Root\Hub\covers" "$H\hub\covers" /E /NJH /NJS /NFL /NDL /NP | Out-Null
 Copy-Item "$Root\Launcher\MaxVolt.cmd" "$H\" -Force
+# automatic repair after a game update (MaxVolt.cmd -> regen\regen.ps1): the script + the same tools the author uses,
+# trimmed to what generation needs: .NET 10 runtime only, Cpp2IL for win-x64, Il2CppInterop.CLI without libclang
+$T = "$Mods\toolchain"
+$R = "$H\regen"
+New-Item -ItemType Directory -Force "$R\dotnet\host", "$R\dotnet\shared\Microsoft.NETCore.App", "$R\cpp2il\runtimes", "$R\interop" | Out-Null
+Copy-Item "$Root\Launcher\regen\regen.ps1" "$R\" -Force
+Copy-Item "$T\dotnet10\dotnet.exe", "$T\dotnet10\LICENSE.txt", "$T\dotnet10\ThirdPartyNotices.txt" "$R\dotnet\" -Force
+robocopy "$T\dotnet10\host\fxr" "$R\dotnet\host\fxr" /E /NJH /NJS /NFL /NDL /NP | Out-Null
+$netRuntime = Get-ChildItem "$T\dotnet10\shared\Microsoft.NETCore.App" -Directory | Sort-Object Name | Select-Object -Last 1
+robocopy $netRuntime.FullName "$R\dotnet\shared\Microsoft.NETCore.App\$($netRuntime.Name)" /E /NJH /NJS /NFL /NDL /NP | Out-Null
+Get-ChildItem "$T\cpp2il" -File | Copy-Item -Destination "$R\cpp2il\" -Force
+robocopy "$T\cpp2il\runtimes\win-x64" "$R\cpp2il\runtimes\win-x64" /E /NJH /NJS /NFL /NDL /NP | Out-Null
+Get-ChildItem "$T\interop_cli" -File | Where-Object { $_.Extension -ne ".xml" } | Copy-Item -Destination "$R\interop\" -Force
+# the Unity base libraries for this Unity version (BepInEx would download them; the repair must not download anything)
+robocopy "$T\unity-libs" "$R\unity-libs" /E /NJH /NJS /NFL /NDL /NP | Out-Null
+foreach ($need in "dotnet\dotnet.exe", "cpp2il\Cpp2IL.dll", "interop\Il2CppInterop.CLI.dll", "unity-libs\UnityEngine.CoreModule.dll") {
+    if (-not (Test-Path "$R\$need")) { throw "repair tools: $need is missing" }
+}
 Set-Content "$H\kit-version.txt" $kitVersion -NoNewline -Encoding ascii
 Copy-Item "$Root\licenses" "$H\licenses" -Recurse -Force -ErrorAction SilentlyContinue
 

@@ -10,10 +10,10 @@ MaxVolt Mods는 EM26용으로 만드는 모든 모드의 기반입니다. 그 �
 ## MaxVolt.cmd가 하는 일
 
 1. 모드 로더(BepInEx)와 허브를 이 아이템 폴더에서 게임 폴더로 복사하거나 업데이트합니다.
-2. 게임 버전을 확인합니다. 게임은 업데이트됐는데 모드가 아직이면, 튕기지 않도록 모드 없이 게임을 시작합니다.
+2. 게임 버전을 확인합니다. 게임은 업데이트됐는데 모드가 아직이면, 모드 로더를 새 버전에 맞게 스스로 조정합니다. 한 번만, 약 1분 정도 걸리며 작은 창이 표시됩니다. 이 아이템에 포함된 도구(regen 폴더)만 사용하고 아무것도 다운로드하지 않습니다. 실패하면 모드가 업데이트될 때까지 튕기지 않도록 모드 없이 게임을 시작합니다.
 3. 게임을 시작합니다.
 
-인터넷에 접속하지 않으며 게임 폴더 밖은 아무것도 바꾸지 않습니다. 일반 텍스트 파일이라 우클릭 후 메모장으로 열면 모든 줄을 볼 수 있습니다. 같은 파일이 [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/MaxVolt.cmd)에도 있습니다.
+인터넷에 접속하지 않으며 게임 폴더 밖은 아무것도 바꾸지 않습니다. 일반 텍스트 파일이라 우클릭 후 메모장으로 열면 모든 줄을 볼 수 있습니다. 같은 파일이 [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/MaxVolt.cmd)에도 있습니다. regen\regen.ps1도 마찬가지이며 [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/regen/regen.ps1)에 있습니다.
 
 ## 구성
 

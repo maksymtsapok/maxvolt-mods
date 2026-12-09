@@ -10,10 +10,10 @@ MaxVolt Mods e baza tuturor modurilor mele pentru EM26. Singur nu schimbă nimic
 ## Ce face MaxVolt.cmd
 
 1. Copiază încărcătorul de moduri (BepInEx) și hubul din folderul acestui articol în folderul jocului sau le actualizează.
-2. Verifică versiunea jocului. Dacă jocul a fost actualizat, dar modurile încă nu, pornește jocul fără moduri ca să nu se blocheze.
+2. Verifică versiunea jocului. Dacă jocul a fost actualizat, dar modurile încă nu, adaptează singur încărcătorul de moduri la noua versiune: o singură dată, cam un minut, o fereastră mică arată asta. Folosește doar unelte care vin cu acest articol (folderul regen) și nu descarcă nimic. Dacă nu reușește, jocul pornește fără moduri ca să nu se blocheze, până când modurile sunt actualizate.
 3. Pornește jocul.
 
-Nu se conectează la internet și nu modifică nimic în afara folderului jocului. Este un simplu fișier text: clic dreapta, deschidere în Notepad, și se vede fiecare linie. Același fișier este pe [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/MaxVolt.cmd).
+Nu se conectează la internet și nu modifică nimic în afara folderului jocului. Este un simplu fișier text: clic dreapta, deschidere în Notepad, și se vede fiecare linie. Același fișier este pe [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/MaxVolt.cmd). La fel și regen\regen.ps1, tot pe [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/regen/regen.ps1).
 
 ## Ce conține
 

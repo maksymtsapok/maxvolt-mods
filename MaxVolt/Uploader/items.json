@@ -37,7 +37,7 @@
         "MaxVolt\\store\\screens\\hub_menu.jpg",
         "MaxVolt\\store\\screens\\hub_panel.jpg"
       ],
-      "changeNote": "1.3.3 (launcher): after a game update the game now starts without mods instead of crashing, until the MaxVolt update is out. The page now explains what MaxVolt.cmd does."
+      "changeNote": "1.3.3: works with the game update of 9 December (build 27258590). Mods load again; restart the game once after Steam downloads this update. New: after future game updates the mods adapt by themselves at the next start (a small window, about a minute), so they keep working without waiting for a fix. If a single mod still breaks, only that mod is turned off and a message names it."
     },
     {
       "key": "autosponsors",

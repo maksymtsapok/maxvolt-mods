@@ -10,10 +10,10 @@ MaxVolt Mods is de basis voor al mijn mods voor EM26. Op zichzelf verandert het 
 ## Wat MaxVolt.cmd doet
 
 1. Kopieert de modloader (BepInEx) en de hub uit de map van dit item naar de spelmap, of werkt ze bij.
-2. Controleert de spelversie. Is het spel bijgewerkt maar de mods nog niet, dan start het spel zonder mods zodat het niet crasht.
+2. Controleert de spelversie. Is het spel bijgewerkt maar de mods nog niet, dan past het de modlader zelf aan de nieuwe versie aan: één keer, ongeveer een minuut, een klein venster laat het zien. Het gebruikt alleen hulpmiddelen die bij dit item horen (map regen) en downloadt niets. Lukt dat niet, dan start het spel zonder mods zodat het niet crasht, tot de mods zijn bijgewerkt.
 3. Start het spel.
 
-Het gaat niet online en verandert niets buiten de spelmap. Het is een gewoon tekstbestand: rechtsklik, openen in Kladblok, en elke regel is te zien. Hetzelfde bestand staat op [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/MaxVolt.cmd).
+Het gaat niet online en verandert niets buiten de spelmap. Het is een gewoon tekstbestand: rechtsklik, openen in Kladblok, en elke regel is te zien. Hetzelfde bestand staat op [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/MaxVolt.cmd). Hetzelfde geldt voor regen\regen.ps1, ook op [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/regen/regen.ps1).
 
 ## Wat erin zit
 

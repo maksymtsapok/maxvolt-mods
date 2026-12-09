@@ -10,10 +10,10 @@ MaxVolt Mods, EM26 için yaptığım tüm modların temeli. Tek başına oyunu d
 ## MaxVolt.cmd ne yapar
 
 1. Mod yükleyiciyi (BepInEx) ve hub'ı bu öğenin klasöründen oyun klasörüne kopyalar ya da günceller.
-2. Oyun sürümünü kontrol eder. Oyun güncellenmiş ama modlar henüz güncellenmemişse, çökmemesi için oyunu modsuz başlatır.
+2. Oyun sürümünü kontrol eder. Oyun güncellenmiş ama modlar henüz güncellenmemişse, mod yükleyicisini yeni sürüme kendisi uyarlar: bir kez, yaklaşık bir dakika, küçük bir pencere bunu gösterir. Yalnızca bu öğeyle gelen araçları kullanır (regen klasörü) ve hiçbir şey indirmez. Bu işe yaramazsa, modlar güncellenene kadar çökmemesi için oyun modsuz başlar.
 3. Oyunu başlatır.
 
-İnternete bağlanmaz ve oyun klasörü dışında hiçbir şeyi değiştirmez. Düz bir metin dosyasıdır: sağ tıkla, Not Defteri ile aç, her satırı görünür. Aynı dosya [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/MaxVolt.cmd) üzerinde de var.
+İnternete bağlanmaz ve oyun klasörü dışında hiçbir şeyi değiştirmez. Düz bir metin dosyasıdır: sağ tıkla, Not Defteri ile aç, her satırı görünür. Aynı dosya [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/MaxVolt.cmd) üzerinde de var. Aynısı regen\regen.ps1 için de geçerli, o da [GitHub](https://github.com/maksymtsapok/maxvolt-mods/blob/main/MaxVolt/Launcher/regen/regen.ps1) üzerinde var.
 
 ## İçinde ne var
 
