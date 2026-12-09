@@ -99,8 +99,10 @@ if /i "%HAVE%"=="%WANT%" (
 )
 >>"%LOG%" echo the game was updated: %HAVE%, loader made for %WANT%
 
+rem unity-build.txt is read from this item's own kit folder: Steam keeps it current, while the copy in the
+rem game folder only appears when the loader itself is updated
 set "UWANT="
-if exist "%STATE%\unity-build.txt" set /p UWANT=<"%STATE%\unity-build.txt"
+if exist "%SRC%kit\BepInEx\MaxVolt\unity-build.txt" set /p UWANT=<"%SRC%kit\BepInEx\MaxVolt\unity-build.txt"
 set "UHAVE="
 pushd "%GAME%"
 for /f "delims=" %%H in ('certutil -hashfile UnityPlayer.dll MD5 2^>nul ^| findstr /r /i /c:"^[0-9a-f][0-9a-f ]*$"') do set "UHAVE=%%H"
