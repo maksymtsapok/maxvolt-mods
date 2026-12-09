@@ -28,6 +28,7 @@ MaxVolt Mods, EM26 için yaptığım tüm modların temeli. Tek başına oyunu d
 - Rewind: kariyeri istenen an kaydetme (F5), saniyeler içinde yükleme (F9), her maçtan önce kopya. Oyun maç ortasında çökerse Devam, hükmen yenilgi yerine maçtan öncesine döndürür.
 - Player Forge: kariyerde istediğin oyuncuyu oluşturma (F7), var olanları düzenleme ve oyuncuları kısa bir kodla paylaşma.
 - Auto Inbox: spam ve scout önerisi yok; bilet, otel, davalar, sadece onay isteyen mektuplar ve boştaki para modda.
+- Cash Menu: para hile menüsü (F2), takımın ve akademinin her bütçesine ekleme yapar ya da bütçeyi ayarlar. MAXVOLT MODS'tan açana kadar kapalıdır.
 
 ## Nasıl kaldırılır
 

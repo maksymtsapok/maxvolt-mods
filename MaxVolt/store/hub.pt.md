@@ -28,6 +28,7 @@ Ele não acessa a internet e não altera nada fora da pasta do jogo. É um simpl
 - Rewind: salvar a carreira a qualquer momento (F5), carregar em segundos (F9), uma cópia antes de cada partida. Se o jogo cair no meio da partida, Continuar volta para antes dela em vez de W.O.
 - Player Forge: criar qualquer jogador dentro da carreira (F7), editar os existentes e compartilhar jogadores com um código curto.
 - Auto Inbox: sem spam nem sugestões do olheiro; passagens, hotéis, processos, cartas de "só OK" e dinheiro livre resolvidos por você.
+- Cash Menu: menu de trapaça de dinheiro (F2), adiciona ou define qualquer orçamento do time e da academia. Desligado até você ativar em MAXVOLT MODS.
 
 ## Como remover
 

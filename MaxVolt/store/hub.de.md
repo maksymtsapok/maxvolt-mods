@@ -28,6 +28,7 @@ Die Datei geht nicht ins Internet und ändert nichts außerhalb des Spielordners
 - Rewind: Karriere jederzeit speichern (F5), in Sekunden laden (F9), eine Kopie vor jedem Match. Stürzt das Spiel mitten im Match ab, geht es mit Fortsetzen zurück vor das Match statt einer Niederlage.
 - Player Forge: beliebige Spieler direkt in der Karriere erstellen (F7), vorhandene bearbeiten und Spieler per Kurzcode teilen.
 - Auto Inbox: kein Spam und keine Scout-Vorschläge; Tickets, Hotels, Klagen, „Nur OK“-Mails und freies Geld erledigt der Mod.
+- Cash Menu: Geld-Cheatmenü (F2), jedes Budget von Team und Akademie erhöhen oder festlegen. Aus, bis du es in MAXVOLT MODS einschaltest.
 
 ## Entfernen
 

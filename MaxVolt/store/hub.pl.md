@@ -28,6 +28,7 @@ Nie łączy się z internetem i nie zmienia niczego poza folderem gry. To zwykł
 - Rewind: zapis kariery w każdej chwili (F5), wczytanie w kilka sekund (F9), kopia przed każdym meczem. Gdy gra wywali się w trakcie meczu, „Kontynuuj” wraca przed mecz zamiast walkowera.
 - Player Forge: tworzenie dowolnego gracza w karierze (F7), edycja istniejących i dzielenie się graczami krótkim kodem.
 - Auto Inbox: bez spamu i propozycji skauta; bilety, hotele, pozwy, listy „tylko OK” i wolne pieniądze załatwia mod.
+- Cash Menu: cheat menu na pieniądze (F2), dodaje lub ustawia dowolny budżet drużyny i akademii. Wyłączony, dopóki nie włączysz go w MAXVOLT MODS.
 
 ## Jak usunąć
 

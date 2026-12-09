@@ -28,6 +28,7 @@ Nem csatlakozik az internethez, és semmit sem módosít a játék mappáján k�
 - Rewind: karrier mentése bármikor (F5), betöltés pár másodperc alatt (F9), másolat minden meccs előtt. Ha a játék meccs közben összeomlik, a Folytatás a meccs elé visz vissza technikai vereség helyett.
 - Player Forge: bármilyen játékos létrehozása a karrierben (F7), a meglévők szerkesztése és megosztás rövid kóddal.
 - Auto Inbox: nincs spam és felderítői ajánlat; jegyek, szállodák, perek, „csak OK” levelek és szabad pénz a mod dolga.
+- Cash Menu: pénzcsaló menü (F2), a csapat és az akadémia bármelyik kerete növelhető vagy beállítható. Kikapcsolva marad, amíg be nem kapcsolod a MAXVOLT MODS menüben.
 
 ## Eltávolítás
 

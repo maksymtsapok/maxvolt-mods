@@ -28,6 +28,7 @@ It doesn't go online and changes nothing outside the game folder. It's a plain t
 - Rewind: save the career any time (F5), load it back in seconds (F9), a copy before every match. If the game crashes mid-match, Continue goes back before the match instead of a forfeit.
 - Player Forge: create any player right in the career (F7), edit existing ones, and share players with a short code.
 - Auto Inbox: no spam letters or scout pitches; tickets, hotels, lawsuits, OK-only letters and free money are handled for you.
+- Cash Menu: money cheat menu (F2), add or set any budget of your team and academy. Off until you turn it on in MAXVOLT MODS.
 
 ## Removing it
 

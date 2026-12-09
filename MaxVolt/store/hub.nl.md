@@ -28,6 +28,7 @@ Het gaat niet online en verandert niets buiten de spelmap. Het is een gewoon tek
 - Rewind: de carrière op elk moment opslaan (F5), in seconden laden (F9), een kopie voor elke wedstrijd. Crasht het spel midden in een wedstrijd, dan gaat Doorgaan terug naar voor de wedstrijd in plaats van een nederlaag.
 - Player Forge: elke speler maken in de carrière (F7), bestaande spelers bewerken en spelers delen met een korte code.
 - Auto Inbox: geen spam of scoutvoorstellen; tickets, hotels, rechtszaken, "alleen OK"-mails en vrij geld worden voor je geregeld.
+- Cash Menu: cheatmenu voor geld (F2), verhoog of bepaal elk budget van je team en academie. Uit totdat je het aanzet in MAXVOLT MODS.
 
 ## Verwijderen
 

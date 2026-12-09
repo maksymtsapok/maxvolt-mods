@@ -28,6 +28,7 @@ No se conecta a internet ni cambia nada fuera de la carpeta del juego. Es un sim
 - Rewind: guardar la carrera en cualquier momento (F5), cargar en segundos (F9), una copia antes de cada partido. Si el juego se cierra en mitad del partido, Continuar vuelve a antes del partido en lugar de una derrota.
 - Player Forge: crear cualquier jugador dentro de la carrera (F7), editar los que ya existen y compartir jugadores con un código corto.
 - Auto Inbox: sin spam ni propuestas del ojeador; billetes, hoteles, demandas, cartas de «solo OK» y dinero libre resueltos por ti.
+- Cash Menu: menú de trucos de dinero (F2), suma o fija cualquier presupuesto del equipo y la academia. Desactivado hasta que lo actives en MAXVOLT MODS.
 
 ## Cómo quitarlo
 

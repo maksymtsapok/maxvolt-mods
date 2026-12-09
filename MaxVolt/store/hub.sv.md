@@ -28,6 +28,7 @@ Den går inte ut på internet och ändrar inget utanför spelmappen. Det är en 
 - Rewind: spara karriären när som helst (F5), ladda på sekunder (F9), en kopia före varje match. Kraschar spelet mitt i en match tar Fortsätt tillbaka före matchen i stället för walkover.
 - Player Forge: skapa vilken spelare som helst i karriären (F7), redigera befintliga och dela spelare med en kort kod.
 - Auto Inbox: inget spam eller scoutförslag; biljetter, hotell, stämningar, "bara OK"-brev och fria pengar sköts åt dig.
+- Cash Menu: fuskmeny för pengar (F2), lägg till eller ställ in valfri budget för laget och akademin. Av tills du slår på den i MAXVOLT MODS.
 
 ## Ta bort
 

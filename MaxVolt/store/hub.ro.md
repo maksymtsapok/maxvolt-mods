@@ -28,6 +28,7 @@ Nu se conectează la internet și nu modifică nimic în afara folderului joculu
 - Rewind: salvarea carierei oricând (F5), încărcare în câteva secunde (F9), o copie înainte de fiecare meci. Dacă jocul se închide în timpul meciului, Continuă duce înapoi înainte de meci, nu la înfrângere.
 - Player Forge: crearea oricărui jucător direct în carieră (F7), editarea celor existenți și schimbul de jucători printr-un cod scurt.
 - Auto Inbox: fără spam și propuneri ale scouterului; bilete, hoteluri, procese, scrisori „doar OK” și bani liberi rezolvate pentru tine.
+- Cash Menu: meniu de trișat pentru bani (F2), adaugă sau setează orice buget al echipei și al academiei. Oprit până îl activezi în MAXVOLT MODS.
 
 ## Cum se elimină
 

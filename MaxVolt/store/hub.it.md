@@ -28,6 +28,7 @@ Non si collega a internet e non modifica nulla fuori dalla cartella del gioco. �
 - Rewind: salvare la carriera in qualsiasi momento (F5), ricaricarla in pochi secondi (F9), una copia prima di ogni partita. Se il gioco crasha a metà partita, Continua riporta a prima della partita invece di una sconfitta.
 - Player Forge: creare qualsiasi giocatore nella carriera (F7), modificare quelli esistenti e condividerli con un codice breve.
 - Auto Inbox: niente spam né proposte dell'osservatore; biglietti, hotel, cause, lettere "solo OK" e soldi liberi gestiti per te.
+- Cash Menu: menu trucchi per i soldi (F2), aggiunge o imposta qualsiasi budget della squadra e dell'accademia. Spento finché non lo attivi in MAXVOLT MODS.
 
 ## Come toglierla
 
