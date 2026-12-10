@@ -13,6 +13,8 @@ if not exist "%GAME%EsportsManager.exe" goto start
 set "STATE=%GAME%BepInEx\MaxVolt"
 if not exist "%STATE%" mkdir "%STATE%" >nul 2>&1
 set "LOG=%STATE%\launcher.log"
+rem keep the log of the previous start: if something went wrong then, its reason stays readable
+if exist "%LOG%" copy /Y "%LOG%" "%STATE%\launcher.prev.log" >nul 2>&1
 >"%LOG%" echo [%date% %time%] MaxVolt launcher, game: %GAME%
 
 set "KITVER="
