@@ -37,7 +37,7 @@
         "MaxVolt\\store\\screens\\hub_menu.jpg",
         "MaxVolt\\store\\screens\\hub_panel.jpg"
       ],
-      "changeNote": "1.3.3: works with the game update of the evening of 9 December (build 27263881). If the mods were off after that update, they work again: restart Steam so it downloads this update, then start the game. The launcher now also keeps the log of the previous start (launcher.prev.log), so problems are easier to find."
+      "changeNote": "1.3.3: works with the game update of 11 December (build 27286806); restart Steam so it downloads this update. The automatic adaptation after game updates is now more reliable: if it fails once, it tries again at the next start, and starting the game twice while it runs no longer breaks it."
     },
     {
       "key": "autosponsors",
